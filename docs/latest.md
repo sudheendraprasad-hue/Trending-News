@@ -1,29 +1,29 @@
-# India Trending Report — 2026-12-06 19:24:52
+# India Trending Report — 2026-12-07 01:20:06
 
 ## Google Trends (India) — top trending searches
-1. [atlético vs betis](https://trends.google.com/trending/rss?geo=IN)
-2. [hrithik roshan](https://trends.google.com/trending/rss?geo=IN)
-3. [ck ramamurthy](https://trends.google.com/trending/rss?geo=IN)
-4. [milan vs parma](https://trends.google.com/trending/rss?geo=IN)
-5. [play match](https://trends.google.com/trending/rss?geo=IN)
-6. [charlotte vs cincinnati](https://trends.google.com/trending/rss?geo=IN)
-7. [pedro porro](https://trends.google.com/trending/rss?geo=IN)
-8. [mayawati](https://trends.google.com/trending/rss?geo=IN)
-9. [tottenham vs arsenal f.c. standings](https://trends.google.com/trending/rss?geo=IN)
-10. [kaku nakhate bofa](https://trends.google.com/trending/rss?geo=IN)
+1. [silver price recovery outlook forecast](https://trends.google.com/trending/rss?geo=IN)
+2. [പലിശ നിരക്ക്](https://trends.google.com/trending/rss?geo=IN)
+3. [സ്ഫോടനം](https://trends.google.com/trending/rss?geo=IN)
+4. [బిగ్ బాస్ 10](https://trends.google.com/trending/rss?geo=IN)
+5. [வட்டி](https://trends.google.com/trending/rss?geo=IN)
+6. [सोने चांदी](https://trends.google.com/trending/rss?geo=IN)
+7. [7](https://trends.google.com/trending/rss?geo=IN)
+8. [பிரகாஷ் ராஜ்](https://trends.google.com/trending/rss?geo=IN)
+9. [sunrise](https://trends.google.com/trending/rss?geo=IN)
+10. [অভিষেক শর্মা](https://trends.google.com/trending/rss?geo=IN)
 
 ## Latest headlines by outlet
 **Times of India**
-- ['Baseless allegations': India rejects Pakistan's claims over Balochistan mine attack](https://timesofindia.indiatimes.com/india/baseless-allegations-india-rejects-pakistans-claims-over-balochistan-mine-attack/articleshow/136503995.cms)
+- [Mark Carney likely to join PM Modi at Toronto rally during Canada visit: Report](https://timesofindia.indiatimes.com/india/mark-carney-likely-to-join-pm-modi-at-toronto-rally-during-canada-visit-report/articleshow/136511397.cms)
 - [50 out of 97: Big win for Cong in Ladakh hill council polls; BJP loses Leh bastion](https://timesofindia.indiatimes.com/india/congress-sweeps-ladakh-hill-council-polls-wins-50-seats/articleshow/136508479.cms)
-- [Video: Drunk motorist drags autorickshaw driver on car bonnet in Mumbai](https://timesofindia.indiatimes.com/city/mumbai/help-autorickshaw-driver-screams-as-drunk-motorist-drags-him-on-car-bonnet-in-mumbais-nalasopara-video-goes-viral/articleshow/136498984.cms)
-- [Memes that went viral, protests that brought change: The year Gen Z took centre stage](https://timesofindia.indiatimes.com/world/rest-of-world/memes-that-went-viral-protests-that-brought-change-the-year-gen-z-took-centre-stage/articleshow/136498742.cms)
-- [DMK: FCRA bill panel pushing through proceedings hurriedly](https://timesofindia.indiatimes.com/india/dmk-fcra-bill-panel-pushing-through-proceedings-hurriedly/articleshow/136508207.cms)
-- [Michael Dell recalls the kindest thing that anyone has ever done for him](https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-says-he-was-a-curious-kid-recalls-the-kindest-thing-that-anyone-has-ever-done-for-him-id-have-to-say-it-was/articleshow/136479823.cms)
-- [US ranks 39th among 51 wealthy nations in immigrant population share: Cato study](https://timesofindia.indiatimes.com/world/us/us-ranks-39th-among-51-wealthy-nations-in-immigrant-population-share-cato-study/articleshow/136507583.cms)
-- [Georgia couple wins $182,345 jury award after insurer denies storm damage claims](https://timesofindia.indiatimes.com/world/us/a-georgia-couple-suffered-water-damage-to-their-home-after-two-storms-and-had-their-insurance-claims-denied-four-years-later-a-jury-has-awarded-them-182345-98-for-breach-of-their-insurance-contract/articleshow/136506089.cms)
-- [AIIMS launches database with brain & blood samples to probe roots of suicidal thoughts](https://timesofindia.indiatimes.com/india/aiims-launches-database-with-650-brain-1200-blood-samples-to-probe-roots-of-suicidal-thoughts/articleshow/136508404.cms)
-- [MP woman cop breaks down after abuse by transgender group during traffic check](https://timesofindia.indiatimes.com/city/bhopal/woman-cop-breaks-down-on-busy-road-after-abuse-by-transgender-group-during-traffic-check-in-mp-video-surfaces/articleshow/136496728.cms)
+- [Gadi Eisenkot announces government formation, sets stage for Netanyahu's exit](https://timesofindia.indiatimes.com/world/middle-east/honoured-to-inform-you-eisenkot-informs-israeli-president-herzog-he-has-formed-government-sets-stage-for-netanyahus-exit/articleshow/136508849.cms)
+- ['BCCI has to sit down with Gautam Gambhir': Zaheer Abbas](https://timesofindia.indiatimes.com/sports/cricket/news/bcci-has-to-sit-down-with-gautam-gambhir-pakistan-legend-zaheer-abbas-says-gavaskar-is-still-respected-in-pakistan/articleshow/136505019.cms)
+- [Auditor raises doubts over SpiceJet’s financial health](https://timesofindia.indiatimes.com/business/india-business/auditor-raises-doubts-over-spicejets-financial-health/articleshow/136511509.cms)
+- [Musk confirms that screenshot of his chat with Bill Gates shared online is 'real'](https://timesofindia.indiatimes.com/technology/tech-news/elon-musk-confirms-that-the-screenshot-of-his-chat-with-bill-gates-shared-online-is-real-agrees-he-said-no-to-gates/articleshow/136510650.cms)
+- [Hijab, 70cc engine & more: Iran's women riders get motorcycle licences but rules apply](https://timesofindia.indiatimes.com/business/international-business/hijab-70cc-engine-limit-and-more-irans-women-riders-finally-get-motorcycle-licences-but-conditions-apply/articleshow/136511684.cms)
+- [Tony Greig's widow won hedge dispute, loses carport fight and must pay costs](https://timesofindia.indiatimes.com/world/australia/tony-greigs-widow-won-a-sydney-court-battle-in-2022-to-have-her-neighbours-hedges-pruned-four-years-later-a-judge-dismissed-her-challenge-to-the-neighbours-proposed-carport-and-ordered-her-to-pay-legal-costs/articleshow/136498283.cms)
+- [Watch: US disables Iran-linked tanker, kills two in separate Caribbean operation](https://timesofindia.indiatimes.com/world/us/watch-us-military-disables-tanker-near-iran-kills-two-narco-terrorists-in-separate-caribbean-operation/articleshow/136509155.cms)
+- [How far will RBI go? Banks divided on future rate action](https://timesofindia.indiatimes.com/business/india-business/how-far-will-rbi-go-banks-divided-on-future-rate-action/articleshow/136511586.cms)
 
 **NDTV**
 - [Despite Ideological Differences: PM Modi Thanks DMK For Delimitation Support](https://www.ndtv.com/india-news/despite-ideological-differences-pm-modi-thanks-dmk-for-delimitation-support-12426601#publisher=newsstand)
@@ -38,6 +38,7 @@
 - [Assam's AIUDF Backs Women's Quota, Opposes 'Contentious' Delimitation Bill](https://www.ndtv.com/india-news/assams-aiudf-backs-womens-quota-opposes-contentious-delimitation-bill-12426293#publisher=newsstand)
 
 **Hindustan Times**
+- [Conspiracy to stop lamp lighting in Madurai: PM Modi in Tamil Nadu](https://www.hindustantimes.com/india-news/conspiracy-to-stop-lamp-lighting-in-madurai-pm-modi-in-tamil-nadu-101796604593871.html)
 - [Indian Youth Congress raises concerns over Meta's content moderation, demands transparency and neutrality](https://www.hindustantimes.com/india-news/indian-youth-congress-raises-concerns-over-metas-content-moderation-demands-transparency-and-neutrality-101796576537971.html)
 - [Lalu makes sudden appearance at RJD legislature party meeting, hints at harsh action against MPs](https://www.hindustantimes.com/india-news/lalu-makes-sudden-appearance-at-rjd-legislature-party-meeting-hints-at-harsh-action-against-mps-101796575025487.html)
 - [Recover victims’ stolen money, not just catch cybercriminals: PM Modi to police chiefs](https://www.hindustantimes.com/india-news/recover-victims-stolen-money-not-just-catch-cybercriminals-pm-modi-to-police-chiefs-101796575878257.html)
@@ -47,23 +48,34 @@
 - [‘We have a reshuffle in mind’: Maharashtra CM Fadnavis says move likely after completion of 2.5 years of Mahayuti govt](https://www.hindustantimes.com/india-news/we-have-a-reshuffle-in-mind-maharashtra-cm-fadnavis-says-move-likely-after-completion-of-2-5-years-of-mahayuti-govt-101796571203616.html)
 - [India rejects Pakistan’s allegations over Reko Diq mine attack in Balochistan, slams ‘gimmick to point fingers’](https://www.hindustantimes.com/india-news/india-rejects-pakistan-s-allegations-over-reko-diq-mine-attack-in-balochistan-slams-gimmick-to-point-fingers-101796570928200.html)
 - [Silchar to get new greenfield airport in 30 months, PM Modi to lay foundation stone in April](https://www.hindustantimes.com/india-news/silchar-to-get-new-greenfield-airport-in-30-months-pm-modi-to-lay-foundation-stone-in-april-101796570506487.html)
-- ['Verdict of Ladakh's youth': Rahul Gandhi hails GenZ over Congress victory in Ladakh local body polls](https://www.hindustantimes.com/india-news/verdict-of-ladakhs-youth-rahul-gandhi-hails-genz-over-congress-victory-in-ladakh-local-body-polls-101796565564206.html)
 
-**Vijay Karnataka** — _unavailable_
+**Vijay Karnataka**
+- [89 ಅಡಿಗೆ ಕುಸಿದ KRS ಡ್ಯಾಂ ನೀರಿನ ಮಟ್ಟ, ಡಿಸೆಂಬರ್‌ನಲ್ಲೇ ಬತ್ತಿದ ಕನ್ನಂಬಾಡಿ ಕಟ್ಟೆ! ದಶಕದಲ್ಲೇ ಅತಿ ಕನಿಷ್ಠ ಮಟ್ಟಕ್ಕೆ ಇಳಿಕೆ](https://vijaykarnataka.com/news/mandya/krs-reservoir-water-level-falls-to-89-feet-in-december-first-week-lowest-since-10-years/articleshow/136511645.cms)
+- [ಮಂಗಳೂರಲ್ಲಿ 76ಕ್ಕೂ ಅಧಿಕ ಅನಧಿಕೃತ ಜಾಹೀರಾತು ಹೋರ್ಡಿಂಗ್‌ಗಳ ಹಾವಳಿ: ಪಾಲಿಕೆಗೆ ಕೋಟ್ಯಂತರ ರೂ ಆದಾಯ ನಷ್ಟ, ಎಲ್ಲೆಲ್ಲಿ ಎಷ್ಟು?](https://vijaykarnataka.com/news/mangaluru/over-76-illegal-advertising-hoardings-found-in-mangaluru-crores-of-revenue-loss-for-municipality/articleshow/136511476.cms)
+- [ನರೇಂದ್ರ ಮೋದಿ ತಿರುಪ್ಪರಂಕುಂದ್ರಂ ಭೇಟಿ: ಲಾರ್ಡ್‌ ಮುರುಗನ್‌ಗೆ ವಿಶೇಷ ಪೂಜೆ, ದೀಪತ್ತೂಣ್‌ಗೆ ಹೂಮಳೆ ಸುರಿಸಿದ ಪ್ರಧಾನಿ](https://vijaykarnataka.com/news/chennai/pm-narendra-modi-visits-tirupparankundram-temple-offer-prayers-to-lord-murugan/articleshow/136498368.cms)
+- [ಮದುವೆಯ ಬಳಿಕವೂ ಅತ್ತೆಯದ್ದೇ ಅಂತಿಮ ನಿರ್ಧಾರವೇ? ಪತ್ನಿ ನಿರ್ಲಕ್ಷ್ಯಕ್ಕೊಳಗಾದರೆ ದಾಂಪತ್ಯದಲ್ಲಿ ಬಿರುಕು!](https://vijaykarnataka.com/lifestyle/relationship/mother-in-law-interference-in-marriage-wife-feels-neglected-husband-wife-relationship/articleshow/136494200.cms)
+- [ನರೇಂದ್ರ ಮೋದಿ ಮಧುರೈ ಭಾಷಣ: ದೀಪತ್ತೂಣ್‌ ವಿವಾದಕ್ಕೆ ʻಶಾಶ್ವತ ಪರಿಹಾರʼ ಕಲ್ಪಿಸುವ ಭರವಸೆ, ಕಾಂಗ್ರೆಸ್‌ ವಿರುದ್ಧ ಕತ್ತಿವರೆಸೆ](https://vijaykarnataka.com/news/chennai/pm-narendra-modi-madurai-speech-accuses-congress-anti-tamil-culture/articleshow/136500740.cms)
+- [ಕೊನೆ ಕ್ಷಣದಲ್ಲಿ ಶಾಸ್ತ್ರಿ - ಜಗ್ಗ ಮಮ್ಮಿ ಸೇಫ್:‌‌ ʻಬಿಗ್‌ ಬಾಸ್‌ʼನಿಂದ ಔಟ್‌ ಆಗಿ ಕಣ್ಣೀರಿಟ್ಟ ಪ್ರಶಾಂತ್!](https://vijaykarnataka.com/tv/bigg-boss-kannada/prashanth-gowda-eliminated-from-bigg-boss-kannada-13/articleshow/136506796.cms)
+- [ಸೊಸೆಯ ಸಂಬಳದಿಂದಲೇ ಮನೆಯ ಖರ್ಚು ನಡೆಯಬೇಕೇ? ಕುಟುಂಬದ ಜವಾಬ್ದಾರಿ ಯಾರದ್ದು](https://vijaykarnataka.com/lifestyle/relationship/working-daughter-in-law-salary-family-expenses-relationship/articleshow/136327940.cms)
+- [ಮೃತರನ್ನು ನಿಂದಿಸಬಾರದು ಎಂಬುದಕ್ಕೆ ಮನುಸ್ಮೃತಿ ನೀಡುವ ವಿವರಣೆ](https://vijaykarnataka.com/religion/hinduism/why-the-manusmriti-advises-respecting-those-who-have-passed-away/articleshow/136498310.cms)
+- [ಲೈಕ್‌ಗಳ ಲೆಕ್ಕಾಚಾರದಲ್ಲಿ ಕಳೆದುಹೋಗದಿರಲಿ ಬದುಕು: Gen Z ಯುವಜನತೆಗೆ ಗುರುದೇವ್ ಶ್ರೀ ಶ್ರೀ ರವಿಶಂಕರ್ ಅವರ ಕಿವಿಮಾತು](https://vijaykarnataka.com/lifestyle/health/social-media-validation-impact-on-youth-mental-wellbeing/articleshow/136475446.cms)
+- [ಬಲೂಚಿಸ್ತಾನ್‌ ಚಿನ್ನದ ಗಣಿಗಾರಿಕೆ ದಾಳಿ ಹಿಂದೆ ʻರಾʼ ಕೈವಾಡ ಆರೋಪ ತಳ್ಳಿಹಾಕಿದ ಭಾರತ: ರೆಕೊ ಡಿಕ್ ಹಿಂದಿನ ಕಥೆ ಏನು?](https://vijaykarnataka.com/news/india/india-flatly-rejects-pakistans-claims-of-raw-involvement-in-reko-diq-mine-attack/articleshow/136504055.cms)
 
 **The Hindu**
+- [‘India has all the ingredients to become a global Sustainable Aviation Fuel player’: Julie Kitcher](https://www.thehindu.com/news/national/india-has-all-the-ingredients-to-become-a-global-sustainable-aviation-fuel-player-julie-kitcher/article71783727.ece)
+- [Centre trying to ‘sensitise’ airlines on surging airfares: Civil Aviation Minister Naidu](https://www.thehindu.com/news/national/centre-trying-to-sensitise-airlines-on-surging-airfares-civil-aviation-minister-naidu/article71783809.ece)
+- [Never about women; only delimitation](https://www.thehindu.com/opinion/op-ed/never-about-women-only-delimitation/article71784691.ece)
+- [Cockroach Janta Party to draft charter seeking action on youth unemployment](https://www.thehindu.com/news/national/kerala/cockroach-janta-party-announces-plans-for-youth-unemployment-charter-at-kochi-event/article71784486.ece)
+- [Beyond Naxalism: winning the peace](https://www.thehindu.com/opinion/op-ed/beyond-naxalism-winning-the-peace/article71784696.ece)
 - [Three persons arrested for possession of countrymade gun in Vellore](https://www.thehindu.com/news/national/tamil-nadu/three-persons-arrested-for-possession-ofcountrymade-gun-in-vellore/article71783666.ece)
 - [Devotees injured in road accident in Vellore](https://www.thehindu.com/news/national/tamil-nadu/devotees-injured-in-road-accident-in-vellore/article71783663.ece)
 - [Crime Branch seeks detailed probe into alleged fraud over proposed Messi visit](https://www.thehindu.com/news/national/kerala/crime-branch-seeks-detailed-probe-into-alleged-fraud-over-proposed-messi-visit/article71784141.ece)
 - [BHEL observes Ambedkar anniversary in Ranipet](https://www.thehindu.com/news/national/tamil-nadu/bhel-observes-ambedkar-anniversary-in-ranipet/article71783648.ece)
 - [Tiger that escaped from enclosure in Vandalur still on the run](https://www.thehindu.com/news/national/tamil-nadu/anna-university-scientists-help-zero-in-on-missing-tiger/article71783358.ece)
-- [Chief Minister moots tourism circuit linking Aroor, Kumbalam](https://www.thehindu.com/news/national/kerala/chief-minister-moots-tourism-circuit-linking-aroor-kumbalam/article71784566.ece)
-- [Police probe parents’ allegation following student’s death](https://www.thehindu.com/news/national/kerala/police-probe-parents-allegation-following-students-death/article71784590.ece)
-- [Girl arrested for siphoning off ₹80.79 lakh from mother’s account; two others held](https://www.thehindu.com/news/national/telangana/20-year-old-woman-siphons-8079-lakh-from-mothers-account-three-arrested/article71784664.ece)
-- [PM offers prayers at Thirupparankundram temple, vows to protect Tamil Nadu’s traditions](https://www.thehindu.com/news/cities/Madurai/pm-offers-prayers-at-thirupparankundram-temple-vows-to-protect-tamil-nadus-traditions/article71784384.ece)
-- [Mamata Banerjee moves Supreme Court to join challenge against CEC appointment law](https://www.thehindu.com/news/national/mamata-banerjee-moves-supreme-court-to-join-challenge-against-cec-appointment-law/article71784700.ece)
 
 **Livemint**
+- [Govt shifts <i>chana </i>sales to small millers to curb hoarding, check price rise](https://www.livemint.com/news/india-plans-new-chana-buffer-stock-release-playbook-to-check-food-inflation-by-preventing-hoarding-by-large-buyers-11796379026774.html)
+- [Australia Tests for Possible Ebola Case in Traveler From Congo](https://www.livemint.com/news/australia-tests-for-possible-ebola-case-in-traveler-from-congo-11796594814202.html)
 - [Ukraine Army Chief Says Deaths and Missing Troops Are Down 25%](https://www.livemint.com/news/world/ukraine-army-chief-says-deaths-and-missing-troops-are-down-25-11796582138344.html)
 - [Ex-Zomato staffer from Delhi pitches his startup on IndiGo flight, offers free samples to hit 1,000 pre-orders | Video](https://www.livemint.com/news/trends/exzomato-staffer-from-delhi-pitches-his-startup-on-indigo-flight-offers-free-samples-to-hit-1-000-pre-orders-video-11796579227277.html)
 - [Trump Accounts: Millions of parents yet to claim free $1,000 for children despite 70 million accounts opened — Report](https://www.livemint.com/news/us-news/trump-accounts-millions-of-parents-yet-to-claim-free-1-000-for-children-despite-70-million-accounts-opened-report-11796577694939.html)
@@ -72,8 +84,6 @@
 - [Goyal sees early first tranche of India-US trade deal](https://www.livemint.com/news/goyal-sees-early-first-tranche-of-india-us-trade-deal-11796565364039.html)
 - [Who is Kevin Kelly? Ireland's ambassador who lauded Delhi Metro as 'clean, efficient, eco-friendly, affordable’](https://www.livemint.com/news/world/irelands-ambassador-lauds-delhi-metro-after-beating-city-traffic-with-it-clean-efficient-eco-friendly-affordable-11796566482992.html)
 - [Who is Errol Musk? Meet Elon Musk’s 80-year-old father, now hospitalised in Rome after suspected mini-stroke](https://www.livemint.com/news/world/who-is-errol-musk-meet-elon-musk-s-80-year-old-father-now-hospitalised-in-rome-after-suspected-ministroke-11796564609572.html)
-- [Vantara case: SC bars fresh probe into SIT-cleared matters, refers animal import law to larger bench; what did it say?](https://www.livemint.com/news/india/vantara-case-sc-bars-fresh-probe-into-sit-cleared-matters-refers-animal-import-law-to-larger-bench-what-did-it-say-11796561026433.html)
-- [Who is Nyesha Uppal? IIT Guwahati graduate secures  ₹2.5 lakh placement offer despite no internship, here’s how](https://www.livemint.com/news/india/who-is-nyesha-uppal-iit-guwahati-graduate-secures-rs-2-5-lakh-placement-offer-despite-no-internship-here-s-how-11796563841303.html)
 
 **Moneycontrol** — _unavailable_
 
@@ -90,20 +100,22 @@
 - [Bengaluru | ದ್ವಿಚಕ್ರವಾಹನದಲ್ಲಿ 9 ಜನರನ್ನು ಕೂರಿಸಿಕೊಂಡು ಸವಾರಿ; ಪ್ರಕರಣ ದಾಖಲು](https://www.varthabharati.in/bangalore-city/bengaluru-case-registered-after-9-people-ride-on-a-single-two-wheeler-2296559)
 
 **Asianet Kannada**
-- [ಗೋಲ್ಡ್ ಚೈನ್ ಖರೀದಿಸುವ ಪ್ಲ್ಯಾನ್ ಇದೆಯಾ? ಪುರುಷರಿಗಾಗಿ ಇಲ್ಲಿವೆ 5 ಸ್ಟೈಲಿಶ್ ಡಿಸೈನ್ಸ್!](https://kannada.asianetnews.com/gallery/fashion/top-5-trending-gold-chain-designs-for-men-latest-stylish-jewellery-options-gvd-3et6vn1)
-- [ಅಣ್ಣಾವ್ರು ನಮ್ಮೆಲ್ಲರ ಭಾವನೆ: 'ಜಗಮೆಚ್ಚಿದ ಮಗ' ಸಿನಿಮಾ ನೋಡಿ ₹2 ನೆನಪಿಸಿಕೊಂಡ ಶಾಸಕ ಮುನಿರತ್ನ](https://kannada.asianetnews.com/sandalwood/mla-munirathna-watches-jaga-mechida-maga-colour-print-prasanna-theatre-dr-rajkumar-sat/articleshow-dbo8p5p)
-- [ನೀವು ಮಾಡುವ ಮೆಸೇಜ್‌ಗೆ 'K' ಅಂತ ರಿಪ್ಲೈ ಬಂದ್ರೆ ಕೋಪ ಬರುತ್ತಾ? ಮಹಿಳೆಯರಿಗೆ ಹೆಚ್ಚು ಟ್ರಿಗರ್ ಮಾಡುತ್ತೆ!](https://kannada.asianetnews.com/relationship/replying-k-text-message-triggers-negative-emotional-response-study-finds-sat/articleshow-x8oaf0p)
-- ['ದೇವರು ಹೃದಯದಲ್ಲಿ ವಾಸಿಸುತ್ತಾನೆ' ದೇಗುಲ ತೆರವಿಗೆ ಆದೇಶ ನೀಡಿದ ಹೈಕೋರ್ಟ್](https://kannada.asianetnews.com/india-news/delhi-high-court-orders-demolition-of-illegal-temple-says-god-resides-in-hearts-and-not-bricks/articleshow-l811hx2)
-- [ನಟಿ ರಮ್ಯಾ ಕೃಷ್ಣನ್ ಪುತ್ರ ಏನು ಮಾಡುತ್ತಿದ್ದಾರೆ? ಸಿನಿಮಾ ಎಂಟ್ರಿ ಬಗ್ಗೆ ಇಲ್ಲಿದೆ ಬಿಗ್ ಅಪ್‌ಡೇಟ್!](https://kannada.asianetnews.com/entertainment/actress-ramya-krishnan-son-studying-in-london-father-krishna-vamsi-shares-career-plans-gvd/articleshow-pae7162)
-- [ತಮ್ಮನಿಂದ ಕ್ಯಾಪ್ಟನ್ಸಿ ಪಡೆದು ದಾಖಲೆ ಬರೆದ ಅಣ್ಣ ಕೃನಾಲ್ ಪಾಂಡ್ಯ; 3ನೇ ಬಾರಿಗೆ ಮುಷ್ತಾಕ್ ಅಲಿ ಚಾಂಪಿಯನ್ ಆದ ಬರೋಡಾ](https://kannada.asianetnews.com/cricket-sports/krunal-pandya-creates-history-baroda-to-3rd-syed-mushtaq-ali-trophy-title/articleshow-p9blgns)
-- [ಮೋದಿ ಸ್ವಾಗತಿಸಿದ ಟಿವಿಕೆ ಸಚಿವ ಸೆಂಗೊಟ್ಟೈಯನ್ ಜೇಬಲ್ಲಿ ಜಯಲಲಿತಾ ಫೋಟೋ! ಬಿಜೆಪಿಗೆ ಕೊಟ್ಟ ಸಂದೇಶವೇನು?](https://kannada.asianetnews.com/karnataka-districts/pm-modi-tamil-nadu-visit-sengottaiyan-jayalalithaa-photo-tvk-thirupparankundram-sat/articleshow-96gyuc5)
-- ['ನನಗೆ ಹುಟ್ಟಿನಿಂದಲೇ ಕಿವಿ ಕೇಳಿಸಲ್ಲ': ಹಿಯರಿಂಗ್ ಏಡ್ ತೋರಿಸಿದ್ಯಾಕೆ ನಟ ಸೈಫ್ ಪುತ್ರ!](https://kannada.asianetnews.com/entertainment/bollywood-actor-saif-ali-khan-son-ibrahim-ali-khan-shows-hearing-aid-on-koffee-with-karan-gvd/articleshow-5hnwxep)
-- [ಶಂಕರಾಚಾರ್ಯರು ದೊಡ್ಡಪ್ಪ, ವಿವೇಕಾನಂದರು ಚಿಕ್ಕಪ್ಪ, ಬಸವಣ್ಣನವರಿಗೆ ಅಪ್ಪ ಎನ್ನೋಣ; ನಿಜಗುಣಾನಂದ ಸ್ವಾಮೀಜಿ](https://kannada.asianetnews.com/karnataka-districts/bagalkote-badagandi-college-medical-pg-inauguration-nijagunananda-swamiji-sr-patil-sat/articleshow-5tygxh2)
-- ['17 ದಿನಗಳಲ್ಲೇ ನನ್ನನ್ನು ಸಂಪೂರ್ಣ ಆವರಿಸಿಬಿಟ್ಟಿದ್ದಾನೆ' ಮಗನ ಬಗ್ಗೆ ಸಮಂತಾ ಭಾವುಕ ಪೋಸ್ಟ್! See Pic](https://kannada.asianetnews.com/entertainment/samantha-ruth-prabhu-melts-hearts-with-rare-glimpse-of-newborn-son-dev/articleshow-g7wrkkw)
+- [Winter Session: ಇಂದು ಬೆಳಗಾವಿಯ ಸುವರ್ಣಸೌಧದ ಸುತ್ತ ನಡೆಯಲಿವೆ 14 ಪ್ರತಿಭಟನೆಗಳು](https://kannada.asianetnews.com/karnataka-districts/14-protests-by-various-organizations-including-farmers-laborers-are-taking-place-today-suvarna-vidhana-soudha-mrq/articleshow-n7tg1kg)
+- [ಕೊಂಕಣ ರೈಲ್ವೆ ಭೂಸಂತ್ರಸ್ತ 538 ಕುಟುಂಬಗಳಿಗೆ ₹91.61 ಕೋಟಿ ಪರಿಹಾರ](https://kannada.asianetnews.com/karnataka-districts/ra-91-61-crore-compensation-for-538-families-displaced-by-konkan-railway-mrq/articleshow-cagz1ds)
+- [ಇಂಡಿಯಾ ಒಕ್ಕೂಟದಲ್ಲಿ ಬಿರುಕು: ಕಾಂಗ್ರೆಸ್‌ನ ಅಚ್ಚರಿಯ ನಿರ್ಧಾರ! 2 ಪಕ್ಷ ಹೊರಗಿಟ್ಟು  ಕಾರ್ಯತಂತ್ರ](https://kannada.asianetnews.com/india-news/ahead-of-the-parliament-s-winter-session-india-bloc-strategy-excludes-two-parties-mrq/articleshow-w77xd4e)
+- [Hubballli: 10 ಎಕರೆಯಲ್ಲಿ 150 ಅಡಿ ಎತ್ತರದ ಸಿದ್ಧಾರೂಢರ ಬೃಹತ್ ಪ್ರತಿಮೆ,  ಮ್ಯೂಸಿಯಂ](https://kannada.asianetnews.com/karnataka-districts/sri-siddharoodha-mutt-in-hubballi-plans-to-create-vast-spiritual-realm-modeled-after-murdeshwar-mrq/articleshow-q9dnbuk)
+- [ಡಿಸೆಂಬರ್ 07, 2026 ರ ಜಾತಕ: ಈ ನಾಲ್ಕು ರಾಶಿಗೆ ಇದು ಸುವರ್ಣ ಸಮಯ, ಪ್ರತಿಯೊಂದು ಕೆಲಸದಲ್ಲೂ ಭಾರಿ ಲಾಭ](https://kannada.asianetnews.com/daily-horoscope/7-december-2026-today-horoscope-for-all-12-zodic-sign-suh/articleshow-eze8l1u)
+- [8ರಂದು ಟ್ಯಾಕ್ಸಿ ಸೇವೆ ಬಂದ್‌: 9ರಿಂದ ವಿಮಾನ ನಿಲ್ದಾಣಕ್ಕೆ ಟ್ಯಾಕ್ಸಿ ಸೇವೆ ಸ್ಥಗಿತ](https://kannada.asianetnews.com/karnataka-districts/taxi-strike-in-dakshina-kannada-udupi-districts-on-december-8-taxi-services-to-airport-to-be-suspended-from-dec-9-mrq/articleshow-yfglcc4)
+- [ಹುಬ್ಬಳ್ಳಿ KMCRIನಲ್ಲಿ ರಾಜ್ಯದ ಮೊದಲ ಸರ್ಕಾರಿ ಐವಿಎಫ್ ಕೇಂದ್ರ; ₹50 ಕೋಟಿಗೂ ಅಧಿಕ ವೆಚ್ಚ](https://kannada.asianetnews.com/karnataka-districts/karnataka-first-government-ivf-centre-at-kmcri-hubballi-cost-exceeds-rs-50-crore-mrq/articleshow-gcfeu02)
+- [ಕ್ಷೇತ್ರ ವಿಂಗಡಣೆ ಬಿಲ್‌ ಅಂಗೀಕಾರಕ್ಕೆ 13 ಎನ್‌ಡಿಎ ರಾಜ್ಯಗಳು ಇಂದಿನಿಂದ ಸಜ್ಜು Delimitattion](https://kannada.asianetnews.com/india-news/13-nda-states-ready-from-today-for-the-passage-of-the-delimitation-bill-mrq/articleshow-oes0ghh)
+- [RBI: ವಾರ್ಷಿಕ 4,33,326 ರೂ. ತಲಾ ಆದಾಯದೊಂದಿಗೆ ಕರ್ನಾಟಕ ದೇಶದಲ್ಲೇ ಮೊದಲ ಸ್ಥಾನ!](https://kannada.asianetnews.com/india-news/karnataka-has-secured-the-top-position-in-the-country-with-an-annual-per-capita-income-of-rs-433326-mrq/articleshow-1ilgt1k)
+- [Bengaluru: ಒಂದೇ ಸ್ಕೂಟರ್‌ನಲ್ಲಿ 9 ಅಪ್ರಾಪ್ತರ ಅಪಾಯಕಾರಿ ಸವಾರಿ; ವಿಡಿಯೋ ವೈರಲ್](https://kannada.asianetnews.com/bengaluru-urban/bengaluru-girinagara-bda-park-dangerous-ride-by-9-minors-on-a-single-scooter-video-goes-viral-mrq/articleshow-p78na4w)
 
 **News18 Kannada** — _unavailable_
 
 **TV9 Kannada**
+- [Horoscope Today: ಇಂದು ಕಾರ್ತಿಕ ಮಾಸದ ಕಡೆಯ ಸೋಮವಾರ; ಈ ಮಂತ್ರ ಜಪಿಸುವುದರಿಂದ ಪಾಪ ಪರಿಹಾರ](https://tv9kannada.com/videos/horoscope-today-6th-december-2026-dr-basavaraj-gurujis-predictions-for-zodiac-signs-2-1270328.html)
+- [ನಿತ್ಯ ಭವಿಷ್ಯ: ಇಂದು ಈ ರಾಶಿಯವರ ಸಂಗಾತಿಯ ಬಗ್ಗೆ ಅಸಮಾಧಾನ, ಅತಿಯಾದ ಕಲಹ](https://tv9kannada.com/horoscope/horoscope-today-december-7-2026-daily-zodiac-predictions-for-all-12-signs-1270308.html)
 - [‘ಮೇಲೆ ಹೋದಷ್ಟೂ ಏಕಾಂಗಿ’, ತಮ್ಮ ಜೀವನದ ಕಷ್ಟ ಹೇಳಿಕೊಂಡ ಕಿಚ್ಚ](https://tv9kannada.com/entertainment/sandalwood/kichcha-sudeep-reveals-superstar-lifes-loneliness-challenges-youre-alone-at-the-top-1270320.html)
 - [ರಾಜಕೀಯಕ್ಕೆ ಎಂಟ್ರಿ, ಸುಳಿವು ಕೊಟ್ಟ ಸುದೀಪ್: ನಟ ಹೇಳಿದ್ದೇನು?](https://tv9kannada.com/entertainment/sandalwood/kiccha-sudeep-hints-at-political-entry-whats-next-for-the-star-actor-1270316.html)
 - [ಏಕದಿನ ಕ್ರಿಕೆಟ್‌ನ ಪರಿಪೂರ್ಣ ಬ್ಯಾಟ್ಸ್‌ಮನ್ ಹೇಗಿರಬೇಕು? ಕೊಹ್ಲಿ ಕೊಟ್ಟ ಉತ್ತರ ವೈರಲ್](https://tv9kannada.com/sports/cricket-news/virat-kohli-dream-odi-batsman-legendary-skills-1270309.html)
@@ -112,19 +124,19 @@
 - [ಸೌಜನ್ಯ ಕೇಸ್​: ಆರಂಭದಿಂದ ಕೇಳಿಬರ್ತಿದ್ದ ಆ ಮೂವರನ್ನ 3 ದಿನ ವಿಚಾರಣೆ ಮಾಡಿದ ಎಸ್​​ಐಟಿ](https://tv9kannada.com/videos/soujanya-case-sit-intensifies-reinvestigation-key-individuals-questioned-1270300.html)
 - [ಒಬ್ರು ಮೇಲೋಬ್ರು: ಒಂದೇ ಸ್ಕೂಟಿಯಲ್ಲಿ 9 ಯುವಕರ ಅಪಾಯಕಾರಿ ಡ್ರೈವಿಂಗ್ ವಿಡಿಯೋ ವೈರಲ್](https://tv9kannada.com/karnataka/bengaluru/9-youths-travel-in-one-scooter-in-bengaluru-banashankari-registered-after-video-viral-1270299.html)
 - [ಸಿದ್ಧಗಂಗಾ ಮಠಕ್ಕೆ ಭೇಟಿಕೊಟ್ಟ ಅಶ್ವಿನಿ ಪುನೀತ್ ರಾಜ್​​ಕುಮಾರ್: ವಿಡಿಯೋ](https://tv9kannada.com/videos/ashwini-puneeth-rajkumar-visited-siddaganga-mutt-watch-video-1270297.html)
-- [ಜನವರಿ ತಿಂಗಳಲ್ಲಿ ಚೀನಾದಲ್ಲಿ ರಿಲೀಸ್ ಆಗಲಿದೆ ‘ರಾಮಾಯಣ’: ತಡವಾಗಲು ಕಾರಣವೇನು?](https://tv9kannada.com/entertainment/bollywood/ramayana-movie-china-release-january-delay-reasons-and-box-office-potential-1270294.html)
-- [ನಿಮ್ಮ ಸಾಧನೆಯ ಲೆಕ್ಕಕೊಡಿ: ಕುಮಾರಸ್ವಾಮಿ ಸರಣಿ ಆರೋಪಗಳಿಗೆ ಡಿಸಿಎಂ ಪರಮೇಶ್ವರ್ ಸವಾಲು](https://tv9kannada.com/politics/account-for-your-achievements-dcm-parameshwaras-challenge-to-hd-kumaraswamy-1270268.html)
 
 **Prajavani**
-- [ಇಪ್ಪತ್ತೈದು ವರ್ಷಗಳ ಹಿಂದೆ: ಕೇರಳ ಬಂದ್‌; ಹಿಂಸಾಚಾರ, ಇಬ್ಬರ ಸಾವು?](https://www.prajavani.net/op-ed/prajavani-archive/kerala-bandh-violence-anniversary-4444740)
-- [ಪಡೋಲೆ ಪ್ರಯಾಣಕ್ಕೆ ಅಡ್ಡಿಪಡಿಸಿದ್ದು  ಅಮಿತ್ ಶಾ: ಸಂಸದ ಕೋಡಿಕ್ಕುನ್ನಿಲ್‌ ಸುರೇಶ್](https://www.prajavani.net/news/india-news/kodikunnil-suresh-alleges-amit-shah-blocked-prashant-padole-travel-4444602)
-- [ವಿಷಪೂರಿತ ಮದ್ಯ: ಮೃತರ ಸಂಖ್ಯೆ 41ಕ್ಕೆ ಏರಿಕೆ](https://www.prajavani.net/news/india-news/odisha-balasore-hooch-tragedy-death-toll-rises-2-4444663)
-- [‘ಕರಸೇವೆ’ ಕರೆ: ಮಥುರಾದಲ್ಲಿ ಉದ್ವಿಗ್ನ ಸ್ಥಿತಿ](https://www.prajavani.net/news/india-news/mathura-krishna-janmabhoomi-kar-seva-tension-4444555)
-- [ಶಬರಿಮಲೆ: ಆನ್‌ಲೈನ್‌ ಬುಕಿಂಗ್‌ನಲ್ಲಿ ಅಕ್ರಮ ತಡೆಗಟ್ಟಲು ಹೈಕೋರ್ಟ್‌ ನಿರ್ದೇಶನ](https://www.prajavani.net/news/india-news/sabarimala-online-booking-irregularities-kerala-high-court-direction-4444750)
-- [ತಿರುಪರನ್‌ಕುಂದ್ರಂ ‌ವಿವಾದ: ಸಂಪ್ರದಾಯದ ವಿರುದ್ಧ ಪಿತೂರಿ ನಡೆದಿದೆ ಎಂದ ಮೋದಿ](https://www.prajavani.net/news/india-news/pm-modi-tirupparankundram-karthigai-deepam-controversy-4444830)
-- [ಈ ದಿನದ ಟಾಪ್ 10 ಸುದ್ದಿಗಳು: ಭಾನುವಾರ, 06 ಡಿಸೆಂಬರ್ 2026](https://www.prajavani.net/news/india-news/top-10-news-of-the-day-sunday-06-december-2026-4445032)
-- [ತಂಬಾಕುನಾಡಿನಲ್ಲಿ 10 ಬಗೆಯ ರಾಗಿ ತಳಿ ಬೆಳೆದ ರೈತ, ಆದಾಯಕ್ಕಿಂತ ಕೃಷಿಯೇ ಇವರ ಖುಷಿ](https://www.prajavani.net/agriculture/farming/karnataka-farmer-grows-ten-types-of-ragi-organic-farming-4444885)
-- [ಬೆಂಗಳೂರು: ಹೆಲ್ಮೆಟ್ ಧರಿಸದೆ ಒಂದೇ ಸ್ಕೂಟರ್‌ನಲ್ಲಿ 9 ಜನರ ಅಪಾಯಕಾರಿ ಪ್ರಯಾಣ!](https://www.prajavani.net/district/bengaluru-city/bengaluru-traffic-violation-nine-people-on-scooter-case-registered-4444736)
+- [ರಾಮನಗರ: ಮಹಿಳಾ ಮೀಸಲಾತಿ, ಕ್ಷೇತ್ರ ವಿಂಗಡಣೆ ಮಸೂದೆಗೆ ಸಾರ್ವಜನಿಕರ ಮಿಶ್ರ ಪ್ರತಿಕ್ರಿಯೆ](https://www.prajavani.net/district/ramanagara/ramalanagara-public-opinion-on-womens-reservation-and-delimitation-bill-4445285)
+- [ಎಪ್ಪತ್ತೈದು ವರ್ಷಗಳ ಹಿಂದೆ: ‘ನೆಹರೂ ಸರ್ಕಾರ ಮತ್ತೆ ಅಧಿಕಾರದಲ್ಲಿದ್ದರೆ ಸಂಕಷ್ಟ‌’](https://www.prajavani.net/op-ed/prajavani-archive/jayaprakash-narayan-nehru-government-criticism-archives-4444743)
+- [ಕಾರ್ಮಿಕರ ಉಚಿತ ಟೂಲ್‌ಕಿಟ್‌ ಬಿಕರಿಗೆ](https://www.prajavani.net/news/karnataka-news/karnataka-labour-department-free-toolkit-scam-hardware-shops-sale-4444634)
+- [ನಗರದಲ್ಲಿ ಇಂದು: ‘ಬಿಯಾಂಡ್‌ ದಿ ಸೀಡ್’ ಕಲಾ ಪ್ರದರ್ಶನ](https://www.prajavani.net/district/bengaluru-city/nagara-dalli-indu-bangalore-events-kadalekayi-parishe-art-exhibition-4445137)
+- [ಲಡಾಖ್: ಕಾಂಗ್ರೆಸ್‌ ಮೇಲುಗೈ](https://www.prajavani.net/news/india-news/congress-wins-ladakh-autonomous-hill-development-council-elections-4445128)
+- [ರೆಪೊ ದರ: ಆರ್‌ಬಿಐ ನಿರೀಕ್ಷಿತ ನಡೆ
+ಕೆಲವು ವಲಯಗಳ ಪಾಲಿಗೆ ಬಿಸಿತುಪ್ಪ](https://www.prajavani.net/op-ed/editorial/rbi-repo-rate-hike-impact-on-economy-and-inflation-4444730)
+- [ಸೋಲುವುದು ಗೆಳೆತನದ ಗೆಲುವು](https://www.prajavani.net/op-ed/nudi-belagu/wisdom-of-friendship-and-ego-4444468)
+- [ನೆಮ್ಮದಿಯ ನಿವೃತ್ತಿಗೆ ಎನ್‌ಪಿಎಸ್](https://www.prajavani.net/business/capital-market/nps-for-peaceful-retirement-planning-4444489)
+- [ವಾಚಕರವಾಣಿ: ‘ಕೆಪಿಎಸ್‌’ ಶಾಲೆಗಳಿಂದ ಬಹುತ್ವಕ್ಕೆ ಗಾಸಿ?](https://www.prajavani.net/op-ed/prajavani-archive/karnataka-public-schools-readers-opinion-education-reforms-4445256)
+- [ವೈಕಲ್ಯ ದೇಹಕ್ಕಷ್ಟೇ, ಪ್ರೀತಿ–ಬಯಕೆಗಲ್ಲ](https://www.prajavani.net/op-ed/opinion/disability-love-and-sexual-rights-awareness-4444729)
 
 **eedina**
 - [ಕಲಬುರಗಿ | ಅಂಬೇಡ್ಕರ್ 70ನೇ ಮಹಾಪರಿನಿರ್ವಾಣ ದಿನಾಚರಣೆ](https://eedina.com/?p=996810)
@@ -139,35 +151,35 @@
 - [ತುಮಕೂರು | ಬಡವರ ಬದುಕಿನಲ್ಲಿ ಬದಲಾವಣೆಯ ವೇಗ ಹೆಚ್ಚಬೇಕು: ಡಾ.ಜಿ.ಪರಮೇಶ್ವರ](https://eedina.com/?p=996763)
 
 ## Cross-source trending keywords (derived from headlines above)
-- Bengaluru (2.9)
+- Bengaluru (4.2)
+- PM Modi (4.0)
+- Report (2.6)
 - India (2.6)
-- Balochistan (2.6)
-- Ladakh (2.6)
-- Video (2.6)
 - Vellore (2.6)
-- PM Modi (2.0)
+- Musk (1.9)
 - Delimitation (1.9)
 - Lalu (1.9)
-- Congress (1.6)
 - Delhi (1.6)
-- probe (1.5)
-- Baseless (1.3)
-- Pakistan's (1.3)
+- Modi (1.5)
+- Toronto (1.3)
+- Canada (1.3)
 - Cong (1.3)
+- Ladakh (1.3)
+- Netanyahu's (1.3)
 
 ## NewsAPI top headlines (India)
 
 ## GNews top headlines (India)
-- [‘వృషకర్మ’ 2 డేస్ కలెక్షన్స్ పోస్టర్ వచ్చేసింది..](https://www.chitrajyothy.com/2026/tollywood/vrushakarma-2-days-box-office-collections-poster-out-kbk-77859.html)
-- ['लोग कब सुधरेंगे?', चलती ट्रेन से आया कूड़े का डिब्बा, व्लॉगर से टकराया... VIDEO देख भड़के लोग](https://www.aajtak.in/trending/story/poorva-express-garbage-box-hits-man-video-viral-tstf-dskc-2715476-2026-12-06)
-- [સાવરકુંડલામાં ગૌચરની જમીન ખુલ્લી કરવાની માગ સાથે માલધારીઓનો ચક્કાજામ: 4 દિવસ પહેલાં મામલતદાર કચેરી અને નગરપાલિકામાં હલ્લાબોલ કર્યો હતો, ઉકેલ ન આવતા ફરી આંદોલન](https://www.divyabhaskar.co.in/local/gujarat/amreli/news/savarkundla-rajula-highway-maldhari-protest-grazing-land-controversy-139903014.html)
-- [Amruta Fadnavis: मी फिरते मळ्यात, नजर माझी तळ्यात…; अमृता फडणवीसांचा जबरदस्त उखाणा, तुम्ही ऐकलात का?](https://www.tv9marathi.com/entertainment/kon-honar-crorepati-amruta-fadnavis-special-ukhana-for-devendra-fadnavis-goes-viral-1822360.html)
-- [Daily Savings SIP 25 Years : માત્ર 50 રૂપિયાથી શરૂ કરો SIP, 25 વર્ષમાં મળશે આટલું મોટું ભંડોળ?](https://tv9gujarati.com/photo-gallery/save-rs-50-daily-sip-25-years-25-6-lakh-fund-for-child-future-compounding-calculation-1560375.html)
-- [Amruta Fadnavis KBC Madhuri Dixit: 'मी फिरते मळ्यात, नजर माझी...'; 'कोण होणार करोडपती'च्या मंचावर अमृता फडणवीस, घेतला खास उखाणा](https://marathi.abplive.com/entertainment/amruta-fadnavis-takes-a-special-ukhana-for-husband-devendra-fadnavis-on-madhuri-dixits-kon-honar-crorepati-1447223)
-- ['डियर क्रिकेट, कुछ और साल साथ रहेंगे...', वनडे टीम में वापसी के बाद रवींद्र जडेजा का भावुक पोस्ट, रिटायरमेंट की अटकलों पर लगाया विराम](https://www.aajtak.in/sports/cricket/story/ravindra-jadeja-drops-big-hint-on-retirement-with-dear-cricket-post-after-odi-comeback-against-sri-lanka-tspoa-dskc-2715528-2026-12-06)
-- [Gautam Gambhir: माफी माग नाहीतर राजीनामा दे...! दिग्गजाची गौतम गंभीरवर सडकून टीका](https://saamtv.esakal.com/sports/javed-akhtar-demands-apology-or-resignation-from-gautam-gambhir-over-sunil-gavaskar-row-sjk95)
-- [ધાબા પર પતંગ ચગાવતી વખતે બાળક નીચે પટકાતા મોત: પાણીની ટાંકી પરથી અચાનક પગ લપસ્યો ને પટકાયો, સારવાર દરમિયાન મોત](https://www.divyabhaskar.co.in/local/gujarat/surat/news/surat-kosad-housing-child-death-kite-flying-accident-139902924.html)
-- [સુરત પોલીસનું છઠ્ઠું હાફ એન્કાઉન્ટર, અમરોલીમાં ચાર ગુનાના વોન્ટેડ આરોપી પર PIએ કર્યું ફાયરિંગ](https://gujarati.abplive.com/news/surat/surat-police-sixth-half-encounter-amroli-accused-annu-cassette-shot-996593)
+- [Kiran Mane on Supriya Sule and Amol Kolhe: सुप्रिया सुळे, अमोल कोल्हेंनी माझं करिअर उद्ध्वस्त केलं, मला आयुष्यातून उठवलं होतं, अभिनेते किरण मानेंचा खळबळजनक आरोप](https://marathi.abplive.com/news/politics/marathi-actor-kiran-mane-slams-supriya-sule-and-amol-kolhe-says-they-destroy-my-acting-career-marathi-news-1447246)
+- [Kaku Nakhate, former Bank of America India chief, dies; Kiran Mazumdar-Shaw expresses grief](https://www.moneycontrol.com/news/business/companies/kaku-nakhate-former-bank-of-america-india-chief-dies-kiran-mazumdar-shaw-expresses-grief-14097176.html)
+- ['For Mr Pawar, the door is shut': Derek O'Brien says INDIA bloc to oppose FCRA Bill without RJD, NCP (SP)](https://timesofindia.indiatimes.com/india/for-mr-pawar-the-door-is-shut-derek-obrien-says-india-bloc-to-oppose-fcra-bill-without-rjd-ncp-sp/articleshow/136499595.cms)
+- [તમિલનાડુ: તિરુપ્પરનકુંદ્રમ સ્થિત દીપથૂન પર પુષ્પવર્ષા કરી PM મોદીએ ભગવાન મુરુગનના દર્શન કર્યા, પ્રવાસના સમય અંગે વિપક્ષના પ્રહાર](https://www.gujaratsamachar.com/news/national/tamil-nadu-pm-modi-to-lord-murugan-by-showering-flowers-at-the-deepthun-in-tirupparanakundram-opposition-attacks-on-travel-timing-12871655381)
+- [Maatrubhumi box office collection day 3: Salman Khan film barely sees any spike, continues to lag behind Shraddha Kapoor's Eetha](https://www.hindustantimes.com/entertainment/bollywood/maatrubhumi-box-office-collection-day-3-salman-khan-film-shows-little-growth-crosses-20-crore-in-first-weekend-101796560309305.html)
+- [ഡിജിറ്റൽ സമ്പദ്‌വ്യവസ്ഥ മുതൽ തുറമുഖ വികസനം വരെ; ഒമാനും സിംഗപ്പൂരും കൈകോർക്കുന്നു](https://www.madhyamam.com/gulf-news/oman/oman-and-singapore-having-ties-1579332)
+- [ക്രിസ്‌മസ്‌ തലേന്ന് പാർലമെന്റ് സമ്മേളനമില്ലെന്ന് കിരൺ റിജിജു](https://www.asianetnews.com/india/no-parliament-session-on-christmas-eve-says-kiren-rijiju-articleshow-yn32n7v)
+- [మ్యూచువల్ ఫండ్ ఇన్వెస్టర్లకు పండగే.. ఈవారం 11 కొత్త స్కీమ్స్ + 1 SIF ఓపెన్.. సబ్‌స్క్రిప్షన్ తేదీలు, పూర్తి వివరాలివే](https://telugu.samayam.com/business/business-news/upcoming-nfos-11-mutual-funds-and-1-sif-opening-for-subscription-this-week-december-7-to-11-2026-dates-details/articleshow/136500779.cms)
+- [06 ડિસેમ્બરના મહત્વના સમાચાર: ડ્રગ્સ સામેના અભિયાન મુદ્દે CM ભૂપેન્દ્ર પટેલનું નિવેદન, કહ્યું અભિયાન માત્ર સરકારનું નહીં દરેક લોકોનું, તો હર્ષ સંઘવીએ કહ્યું કે ગુજરાતમાંથી ડ્રગ્સના દાનવોનો થશે સંપૂર્ણ](https://tv9gujarati.com/gujarat/gujarat-latest-live-news-and-samachar-today-06-december-2026-politics-weather-updates-daily-breaking-news-national-news-international-news-sports-news-headlines-in-gujarati-1560206.html)
+- [રોજ માઈક્રોવેવમાં ખાવાનું ગરમ કરવું કેટલું સુરક્ષિત? સ્વાસ્થ્ય પર આની અસર થાય છે કે નહીં?](https://tv9gujarati.com/lifestyle/microwave-food-heating-is-it-safe-to-use-a-microwave-every-day-know-the-health-effects-and-essential-safety-tips-1560667.html)
 
 ## X (Twitter) trending topics — India
 _Skipped — set TWITTER_BEARER_TOKEN in .env to enable. Note: GET /1.1/trends/place requires a paid X API tier (Basic or higher)._
