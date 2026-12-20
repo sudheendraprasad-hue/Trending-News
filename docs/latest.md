@@ -1,31 +1,33 @@
-# India Trending Report — 2026-12-20 18:57:36
+# India Trending Report — 2026-12-20 22:03:46
 
 ## Google Trends (India) — top trending searches
-1. [who won](https://trends.google.com/trending/rss?geo=IN)
-2. [ada metformin](https://trends.google.com/trending/rss?geo=IN)
-3. [bigg boss 20 winner in hindi](https://trends.google.com/trending/rss?geo=IN)
-4. [who](https://trends.google.com/trending/rss?geo=IN)
-5. [voting](https://trends.google.com/trending/rss?geo=IN)
-6. [tom holland](https://trends.google.com/trending/rss?geo=IN)
-7. [pakistan women's national cricket team vs west indies women match scorecard](https://trends.google.com/trending/rss?geo=IN)
-8. [ys jagan](https://trends.google.com/trending/rss?geo=IN)
-9. [vote](https://trends.google.com/trending/rss?geo=IN)
-10. [harry maguire](https://trends.google.com/trending/rss?geo=IN)
+1. [la liga](https://trends.google.com/trending/rss?geo=IN)
+2. [kylian mbappé](https://trends.google.com/trending/rss?geo=IN)
+3. [bangladesh women's national cricket team vs new zealand women's national cricket team match scorecard](https://trends.google.com/trending/rss?geo=IN)
+4. [real madrid games](https://trends.google.com/trending/rss?geo=IN)
+5. [rams vs cowboys](https://trends.google.com/trending/rss?geo=IN)
+6. [hayley matthews](https://trends.google.com/trending/rss?geo=IN)
+7. [marc casadó](https://trends.google.com/trending/rss?geo=IN)
+8. [real madrid match](https://trends.google.com/trending/rss?geo=IN)
+9. [kerala lottery results sm 86](https://trends.google.com/trending/rss?geo=IN)
+10. [laliga games](https://trends.google.com/trending/rss?geo=IN)
 
 ## Latest headlines by outlet
 **Times of India**
-- [Chhattisgarh assembly protest: What triggered thousands to storm the House?](https://timesofindia.indiatimes.com/india/chhattisgarh-assembly-protest-what-triggered-thousands-to-storm-the-house/articleshow/136897896.cms)
-- ['Like Jallianwala Bagh': Hasina warns 'counter-blow' as 8 die in Bangladesh violence](https://timesofindia.indiatimes.com/india/like-jallianwala-bagh-hasina-warns-counter-blow-as-8-die-bangladesh-violence/articleshow/136894701.cms)
-- ['Bigg Boss 20' winner: Yung DSA lifts the trophy; takes home Rs 50 lakh prize money](https://timesofindia.indiatimes.com/tv/news/hindi/bigg-boss-20-winner-yung-dsa-lifts-the-trophy-takes-home-rs-50-lakh-prize-money/articleshow/136903538.cms)
-- [Made-in-India Hercules? Lockheed eyes India hub amid Rs 1 lakh cr IAF aircraft hunt](https://timesofindia.indiatimes.com/defence/news/made-in-india-hercules-lockheed-eyes-india-for-c-130j-mega-india-hub-amid-rs-1-lakh-cr-iaf-hunt/articleshow/136901841.cms)
-- [Dance India Dance-fame Khushboo, companion killed as scooter crushed between 2 cars](https://timesofindia.indiatimes.com/city/bhopal/dance-india-dance-fame-dancer-khushboo-panchal-companion-killed-as-scooter-crushed-between-2-cars-in-ujjain/articleshow/136901659.cms)
+- [Probe possible role of your border forces in intrusions, India tells Pakistan](https://timesofindia.indiatimes.com/india/probe-possible-role-of-your-border-forces-in-intrusions-india-tells-pakistan/articleshow/136904504.cms)
+- [Trade deals will unlock markets worth Rs 1,500 lakh crore for India: PM Modi](https://timesofindia.indiatimes.com/india/trade-deals-will-unlock-markets-worth-rs-1500-lakh-crore-for-india-pm-modi/articleshow/136904501.cms)
+- [Tata Sons may induct Chandra as additional director if AGM deadline missed](https://timesofindia.indiatimes.com/business/india-business/tata-sons-may-induct-chandra-as-additional-director-if-agm-deadline-missed/articleshow/136903931.cms)
+- [‘Sonia’s name may’ve been put in roll without her knowledge’: Priyanka Gandhi](https://timesofindia.indiatimes.com/india/sonias-name-mayve-been-put-in-roll-without-her-knowledge-priyanka-gandhi/articleshow/136904503.cms)
+- [Washout forecast for winter, and it’s frosty in opposition camp](https://timesofindia.indiatimes.com/india/washout-forecast-for-winter-and-its-frosty-in-opposition-camp/articleshow/136904502.cms)
+- [Indian-origin researcher quits Google, warns of ‘AI Chernobyl’](https://timesofindia.indiatimes.com/world/us/indian-origin-researcher-quits-google-warns-of-ai-chernobyl/articleshow/136904508.cms)
+- [‘Incompetent’ oppn ‘unconcerned’ with national interest govt’s biggest hurdle: Shah](https://timesofindia.indiatimes.com/india/incompetent-oppn-unconcerned-with-national-interest-govts-biggest-hurdle-amit-shah/articleshow/136904505.cms)
+- [Canadian man kept working after two crashes as a teen; judge awards C$476k](https://timesofindia.indiatimes.com/world/canada/a-canadian-man-injured-in-two-road-accidents-as-a-teenager-kept-doing-physically-demanding-work-in-his-familys-concrete-business-a-judge-has-now-awarded-him-c476726-66-including-c250000-for-future-earnings-loss/articleshow/136873430.cms)
+- [IndiGo board okays record order for 1,000 CFM engines](https://timesofindia.indiatimes.com/business/india-business/indigo-board-okays-record-order-for-1000-cfm-engines/articleshow/136903934.cms)
 - [Michael Dell on 45 years of using PCs: AI is changing how we use computers](https://timesofindia.indiatimes.com/technology/tech-news/michael-dell-is-very-impressed-says-that-i-have-been-building-and-using-pcs-for-more-than-45-years-for-years-we-have-had-to-learn-how-to-use-computer-now-just-talk-to-your-pc-and-tell-it-/articleshow/136896595.cms)
-- [Administration delaying LAHDCs' formation to help BJP grab 3 dists: Wangchuk](https://timesofindia.indiatimes.com/india/administration-delaying-lahdcs-formation-to-help-bjp-grab-3-dists-wangchuk/articleshow/136903128.cms)
-- [UK property owner borrowed over £1.6m; court rules on lenders' recovery rights](https://timesofindia.indiatimes.com/world/uk/a-british-property-owner-borrowed-over-1-6-million-from-two-lenders-and-received-mental-health-debt-protection-in-2022-four-years-later-appeal-judges-have-ruled-that-lenders-can-recover-debts-outside-the-scheme/articleshow/136901281.cms)
-- [Allowed to attend LS in custody, Engineer Rashid to raise J&K statehood issue](https://timesofindia.indiatimes.com/india/allowed-to-attend-ls-in-custody-engineer-rashid-to-raise-jk-statehood-issue/articleshow/136903127.cms)
-- [Google DeepMind's AI 'mind-reader' Neel Nanda quits, has a warning: AI may fool us](https://timesofindia.indiatimes.com/technology/tech-news/google-deepminds-ai-mind-reader-neel-nanda-quits-says-this-is-not-just-about-google-and-warns-ai-may-soon-be-smart-enough-to-fool-humans/articleshow/136868675.cms)
 
 **NDTV**
+- [Punjab Police Bust Terror Modules, Arrest 25 Operatives In 50-Day Crackdown](https://www.ndtv.com/india-news/punjab-police-bust-terror-modules-arrest-25-operatives-in-50-day-crackdown-12491641#publisher=newsstand)
+- [At BJP National Executive, Focus On Winning Formula For Next Year's Polls](https://www.ndtv.com/india-news/at-bjp-national-executive-focus-on-winning-formula-for-next-years-polls-12491634#publisher=newsstand)
 - ['Honest Engine' vs 'Tiger Zinda Hai': How Punjab Poll Battle Is Heating Up](https://www.ndtv.com/india-news/honest-engine-vs-tiger-zinda-hai-how-punjab-poll-battle-is-heating-up-12491614#publisher=newsstand)
 - [PM Modi's 'Biscuits From Varanasi' Example On What Trade Deals Can Do For India](https://www.ndtv.com/india-news/citing-varanasis-biscuits-pm-modi-explains-what-trade-deals-can-do-for-india-12491446#publisher=newsstand)
 - [Fake Reports, Probe Stonewalled: What Led To Bengal Mine Horror](https://www.ndtv.com/india-news/warnings-ignored-sop-bypassed-bogus-reports-what-led-to-bengal-mine-horror-12491405#publisher=newsstand)
@@ -34,10 +36,10 @@
 - [Baby Dies Of Hypothermia In Freezing Gaza, 4th Since November](https://www.ndtv.com/world-news/baby-dies-of-hypothermia-in-freezing-gaza-4th-since-november-12491393#publisher=newsstand)
 - [Gujarat Cop Found Hanging In Panchmahal Forest, Family Demands Probe](https://www.ndtv.com/india-news/gujarat-cop-found-hanging-in-panchmahal-forest-family-demands-probe-12491384#publisher=newsstand)
 - [9 Years After Nagrota Attack, Arrest Warrant Against Jaish Deputy Chief Abdul Rauf Asghar](https://www.ndtv.com/india-news/9-years-after-nagrota-attack-arrest-warrant-against-jaish-deputy-chief-abdul-rauf-asghar-12491078#publisher=newsstand)
-- [Like 'Lal Batti', Sirens Should Go Too: What PM Told BJP Leaders At Key Meet](https://www.ndtv.com/india-news/hooters-sirens-should-go-like-lal-batti-pm-modi-at-bjp-national-executive-meet-12491215#publisher=newsstand)
-- [Russian Strikes Kill 4 In Ukraine, Kyiv Responds With 200 Drones And Missiles](https://www.ndtv.com/world-news/russian-strikes-kill-4-in-ukraine-kyiv-responds-with-200-drones-and-missiles-12491295#publisher=newsstand)
 
 **Hindustan Times**
+- [Tourist vehicle skids in J&K's Sonamarg injuring 21; one critical](https://www.hindustantimes.com/india-news/tourist-vehicle-skids-in-j-ks-sonamarg-injuring-21-one-critical-101797792696514.html)
+- [Bhopal Metro tunnel work begins amid protests, heavy police deployment](https://www.hindustantimes.com/india-news/bhopal-metro-tunnel-work-begins-amid-protests-heavy-police-deployment-101797792409595.html)
 - [Man assaulted during quarrel at cafe in south Delhi's Lado Sarai; case registered](https://www.hindustantimes.com/india-news/man-assaulted-during-quarrel-at-cafe-in-south-delhis-lado-sarai-case-registered-101797788961677.html)
 - [‘Shallow understanding of woman’s dignity’: TVK’s Keerthana slams AIADMK minister over remarks on attire](https://www.hindustantimes.com/india-news/tvk-keerthana-slams-aiadmk-minister-sellur-k-raju-over-remarks-on-attire-101797781924455.html)
 - [LKG student beaten with stick by teacher in Telangana](https://www.hindustantimes.com/india-news/lkg-student-beaten-with-stick-by-teacher-in-telangana-101797788414795.html)
@@ -46,8 +48,6 @@
 - [Two Nihang Sikhs attacked in Sangrur; FIR registered, cops cite monetary dispute](https://www.hindustantimes.com/india-news/two-nihang-sikhs-attacked-in-sangrur-fir-registered-cops-cite-monetary-dispute-101797778695062.html)
 - [Lockheed eyes C-130J production in India as IAF launches  ₹1 lakh crore aircraft hunt](https://www.hindustantimes.com/india-news/lockheed-eyes-c-130j-production-in-india-as-iaf-launches-rs-1-lakh-crore-aircraft-hunt-101797775526235.html)
 - [Miscreants set Gujarat AAP MLA Gopal Italia's office ablaze, steal two computers](https://www.hindustantimes.com/india-news/miscreants-set-gujarat-aap-mla-gopal-italias-office-ablaze-steal-two-computers-101797781656231.html)
-- ['Returned home after unlocking markets worth  ₹1,500 lakh crore': PM Modi on three trade agreements](https://www.hindustantimes.com/india-news/returned-home-after-unlocking-markets-worth-rs-1-500-lakh-crore-pm-modi-on-three-trade-agreements-101797781214540.html)
-- [NE’s first multi-organ donation: Assam donor’s heart reach WB, other organs go to Guwahati patients](https://www.hindustantimes.com/india-news/nes-first-multi-organ-donation-assam-donor-s-heart-reach-wb-other-organs-go-to-guwahati-patients-101797780005431.html)
 
 **Vijay Karnataka**
 - [‘ನಳಿನಿಯೂ ಸಂತ್ರಸ್ತೆ, ಕ್ಷಮಿಸಲು ನಾನು ಯಾರು?’: ರಾಜೀವ್ ಗಾಂಧಿ ಹತ್ಯೆ ಅಪರಾಧಿಯ ಭೇಟಿ ಕುರಿತು ಪ್ರಿಯಾಂಕಾ ವಾದ್ರಾ ಭಾವುಕ ಮಾತು](https://vijaykarnataka.com/news/india/priyanka-vadras-emotional-remarks-regarding-her-meeting-with-rajiv-gandhi-assassination-convict-nalini/articleshow/136901763.cms)
@@ -62,16 +62,16 @@
 - [`ಹಳೇಬೀಡು ನಮ್ಮ ಎಂಜಿನಿಯರ್‌ಗಳಿಗೆ ದೊಡ್ಡ ಪಾಠ’: ಕರುನಾಡ ದೇವಾಲಯದ ವಾಸ್ತುಶಿಲ್ಪದ ನಿಖರತೆಗೆ ಮನಸೋತ ಆನಂದ್ ಮಹೀಂದ್ರಾ](https://vijaykarnataka.com/news/karnataka/anand-mahindra-praises-halebidu-hoysaleswara-temple-is-great-lesson-for-our-engineers/articleshow/136896245.cms)
 
 **The Hindu**
-- [PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet](https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece)
+- [AMPRS develops plant-based mosquito-repellent cream](https://www.thehindu.com/news/national/kerala/amprs-develops-plant-based-mosquito-repellent-cream/article71838684.ece)
+- [Haryana Congress holds women’s empowerment, leadership training camp](https://www.thehindu.com/news/national/haryana/haryana-cong-holds-womens-empowerment-leadership-training-camp/article71838147.ece)
+- [Cochin Carnival celebrations kick off](https://www.thehindu.com/news/national/kerala/cochin-carnival-celebrations-kick-off/article71838883.ece)
+- [Mekedatu project will create another Hassan in terms of human-elephant conflict, warns wildlife scientist Sanjay Gubbi](https://www.thehindu.com/news/national/karnataka/karnataka-mekedatu-project-will-create-another-hassan-in-terms-of-human-elephant-conflict-warns-wildlife-scientist-sanjay-gubbi/article71837945.ece)
 - [Karnataka Legislature’s special session set to adopt resolution against delimitation](https://www.thehindu.com/news/national/karnataka/karnataka-legislatures-special-session-set-to-adopt-resolution-against-delimitation/article71838729.ece)
+- [PM Modi targets Congress for not appointing a woman Minister in Karnataka Cabinet](https://www.thehindu.com/news/national/karnataka/indian-prime-minister-narendra-modi-targets-congress-for-not-appointing-a-woman-minister-in-karnataka-cabinet/article71837921.ece)
 - [Karnataka: JD(S) leader H.D Kumaraswamy urges women to prepare to contest 112 Assembly seats in 2028](https://www.thehindu.com/news/national/karnataka/karnataka-jds-leader-hd-kumaraswamy-urges-women-to-prepare-to-contest-112-assembly-seats-in-2028/article71838530.ece)
 - [Bank of Maharashtra cyber fraud: ₹9 crore traced-frozen, ₹2.5 crore back into original accounts](https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-cyber-fraud-9-crore-traced-frozen-25-crore-back-into-original-accounts/article71839166.ece)
 - [Agriculture success in India but challenges remain](https://www.thehindu.com/opinion/op-ed/agriculture-success-in-india-but-challenges-remain/article71838757.ece)
 - [Laser-lit weddings put pilots’ vision at risk near Delhi’s IGI Airport](https://www.thehindu.com/news/cities/Delhi/laser-lit-weddings-put-pilots-vision-at-risk-near-delhis-igi-airport/article71838435.ece)
-- [SRMIST honours 54 distinguished alumni](https://www.thehindu.com/news/national/tamil-nadu/srmist-honours-54-distinguished-alumni/article71836247.ece)
-- [Street musicians take centre stage at GCC’s ‘Awesome Weekend’](https://www.thehindu.com/news/cities/chennai/street-musicians-take-centre-stage-at-gccs-awesome-weekend/article71835899.ece)
-- [Vaikuntha Ekadashi celebrated at Sri Parthasarathi Perumal Temple](https://www.thehindu.com/news/cities/chennai/vaikuntha-ekadashi-celebrated-at-sri-parthasarathi-perumal-temple/article71838722.ece)
-- [DMK will never act against interests of minorities: Stalin](https://www.thehindu.com/news/national/tamil-nadu/dmk-will-never-act-against-interests-of-minorities-stalin/article71839031.ece)
 
 **Livemint**
 - [15,100 Indian tech professionals returned from US in 2025, up 56%; what is prompting them to move back home?](https://www.livemint.com/news/world/15100-indian-tech-professionals-returned-from-us-in-2025-up-56-what-is-prompting-them-to-move-back-home-11797789210986.html)
@@ -114,6 +114,7 @@
 **News18 Kannada** — _unavailable_
 
 **TV9 Kannada**
+- [ನಿತ್ಯ ಭವಿಷ್ಯ: ಇಂದು ಈ ರಾಶಿಯವರನ್ನು ಆಸ್ತಿ ವಿಷಯದಲ್ಲಿ ಮೋಸ ಮಾಡುವ ಸಾಧ್ಯತೆ](https://tv9kannada.com/horoscope/horoscope-today-december-21-2026-people-of-this-zodiac-sign-should-be-cautious-about-property-matters-1275547.html)
 - [ಸೈಬರ್ ವಂಚನೆ ಕೇಸ್​: ಸರ್ಕಾರ ಮತ್ತು ಬಿಸಿಸಿಐ ಖಾತೆಗಳಿಗೆ 90 ಕೋಟಿ ರೂ ಹಿಂದಿರುಗಿಸಿದ ಬ್ಯಾಂಕ್ ಆಫ್ ಮಹಾರಾಷ್ಟ್ರ](https://tv9kannada.com/national/cyber-fraud-case-bank-of-maharashtra-returns-rs-90-crore-to-government-and-bcci-accounts-1275553.html)
 - [ಐಪಿಎಲ್ 2027ಕ್ಕೆ 20ನೇ ವರ್ಷದ ಸಂಭ್ರಮ; ಅಭಿಮಾನಿಗಳಿಗೆ ಭರ್ಜರಿ ಸರ್ಪ್ರೈಸ್ ನೀಡಲು ಬಿಸಿಸಿಐ ಸಿದ್ಧತೆ](https://tv9kannada.com/sports/cricket-news/ipl-2027-retro-jerseys-documentary-20th-season-1275548.html)
 - [ಫಿನಾಲೆಗೂ ಮುನ್ನವೇ ಬಿಗ್ ಬಾಸ್ ಮನೆಯಿಂದ ಹೊರಬಿದ್ದ ಕಿರಣ್; ನಗುತ್ತಲೇ ಹೊರಬಂದ್ರು ಶಾಸ್ತ್ರಿ](https://tv9kannada.com/entertainment/television/kiran-shastri-eliminated-from-bigg-boss-before-finale-105-day-journey-ends-1275503.html)
@@ -123,20 +124,18 @@
 - [ಸರ್ಕಾರಿ ಕಚೇರಿಗಳ ಬೆನ್ನಲ್ಲೇ ಪಾರ್ಕ್‌ಗಳಿಗೂ ಪವರ್ ಕಟ್! ಜನರ ಅಸಮಾಧಾನ](https://tv9kannada.com/karnataka/bengaluru/following-power-cuts-at-government-offices-electricity-supply-to-parks-in-bengaluru-has-also-been-disconnected-1275523.html)
 - [ಬಿಜೆಪಿ ಕಾರ್ಯಕಾರಿಣಿ ಸಭೆಯಲ್ಲಿ ಪ್ರಧಾನಿ ಮೋದಿ ಮಾತು: ಲೈವ್​ ನೋಡಿ](https://tv9kannada.com/videos/bjp-national-executive-meeting-here-is-pm-narendra-modi-live-speech-1275531.html)
 - [ಇರುವುದೇ ಏಳು ದಿನಗಳು, ಎಷ್ಟು ವಿಚಾರಗಳು ಮಾತನಾಡುವುದಿದೆ; ಸರ್ವಪಕ್ಷ ಸಭೆಯಲ್ಲಿ ವಿಪಕ್ಷಗಳಿಂದ ಬೇಡಿಕೆಗಳ ಮಹಾಪೂರ](https://tv9kannada.com/national/parliament-winter-session-from-december-21-30-all-party-meeting-held-at-delhi-1275532.html)
-- [Video: ಯುವಕನ ಮದ್ವೆ ಜೀವನ ತೆರೆದಿಟ್ಟ ಬೈಕ್ ಹಿಂದೆ ಸ್ಲೇಟ್‌ನಲ್ಲಿ ಬರೆದ ಸಾಲುಗಳು](https://tv9kannada.com/trending/young-man-grabs-attention-with-lines-written-on-a-slate-behind-his-bike-1275505.html)
 
 **Prajavani**
+- [ಬಾಂಗ್ಲಾದೇಶ: 8 ಮಂದಿ ಸಾವು](https://www.prajavani.net/news/world-news/bangladesh-clashes-deaths-awami-league-4477533)
+- [ಸಂಘಟಿತ ಪ್ರಯತ್ನದ ಫಲ: ಗಂಭೀರ್](https://www.prajavani.net/sports/cricket/gautam-gambhir-india-victory-sri-lanka-series-4477567)
+- [ರಾಷ್ಟ್ರಮಟ್ಟದ ಕಬಡ್ಡಿ: ರಾಜಸ್ಥಾನ ಚಾಂಪಿಯನ್, ಫೈನಲ್‌ನಲ್ಲಿ ಎಡವಿದ ಹರಿಯಾಣ](https://www.prajavani.net/sports/other-sports/rajasthan-wins-national-kabaddi-championship-byadgi-4477669)
+- [ಉಮಾ ಕಶ್ವಿ ಮಿಂಚು: ಭಾರತದ ಮುಡಿಗೆ ಕಿರೀಟ](https://www.prajavani.net/sports/cricket/india-women-u-nineteen-asia-cup-victory-uma-kashvi-4477412)
+- [ಕಲ್ಲಿದ್ದಲು ಗಣಿ: ಮತ್ತೊಂದು ಶವ ಹೊರಕ್ಕೆ](https://www.prajavani.net/news/india-news/west-bengal-coal-mine-blast-rescue-operation-updates-4477040)
+- [ಸಿ.ಎಂ. ಮನವಿಗೂ ಬಗ್ಗದ ಕಾರ್ಯಕರ್ತೆಯರು](https://www.prajavani.net/district/bengaluru-city/bengaluru-anganwadi-workers-protest-fifth-day-4477516)
 - [ಸಲಗದ ದಾಳಿಗೆ ಅಮಾಯಕರ ಬಲಿ
  ಅರಣ್ಯ ಇಲಾಖೆ ನಿದ್ದೆಯಿಂದ ಏಳಲಿ](https://www.prajavani.net/op-ed/editorial/kodagu-elephant-attack-human-wildlife-conflict-forest-department-4477331)
 - [‘ಸತ್ಯಾಸತ್ಯತೆ ನ್ಯಾಯಾಲಯದಲ್ಲಿ ನಿರೂಪಿಸಲಿ’](https://www.prajavani.net/news/karnataka-news/r-ashoka-statement-sonia-gandhi-fir-court-order-4477309)
-- [ದತ್ತ ಜಯಂತಿ ಮುನ್ನಾದಿನ ಘರ್ಷಣೆ: ಬಿಜೆಪಿ ಪ್ರತಿಭಟನೆ](https://www.prajavani.net/district/chikkamagaluru/chikkamagaluru-bjp-protest-clash-datta-jayanti-4477368)
-- [‘ಮಾತೃಸಂಗಮ’ದಲ್ಲಿ ಸ್ತ್ರೀ ಶಕ್ತಿ ಅನಾವರಣ](https://www.prajavani.net/district/bengaluru-city/havyaka-women-convention-matrusangama-bengaluru-4477305)
-- [‘ರಾಜಮಾತೆ ಬಿರುದುಗಿಂತ ಸಂವಿಧಾನವೇ ಶ್ರೇಷ್ಠ’](https://www.prajavani.net/news/karnataka-news/pralhad-joshi-criticizes-dk-shivakumar-over-sonia-gandhi-remarks-4476708)
 - [‘ಪ್ರಧಾನಿ ಹುದ್ದೆ ತ್ಯಾಗ ಮಾಡಿದ ರಾಜಮಾತೆಗೆ ಕಿರುಕುಳ’](https://www.prajavani.net/news/karnataka-news/dk-shivakumar-supports-sonia-gandhi-on-fir-case-4476463)
-- [‘ಕಾಂಗ್ರೆಸ್‌–ಎಸ್‌ಪಿ ಸೀಟು ಹಂಚಿಕೆ: ಮಾತುಕತೆ ಅಂತಿಮ’](https://www.prajavani.net/news/india-news/congress-sp-seat-sharing-uttar-pradesh-election-4477358)
-- [‘ಬುಕ್ಕಿಂಗ್‌ ಇಲ್ಲದೆ ಬರುತ್ತಿರುವ ಭಕ್ತರ ಸಂಖ್ಯೆ ಹೆಚ್ಚಳದಿಂದ ಸಮಸ್ಯೆ’](https://www.prajavani.net/news/india-news/sabarimala-pilgrimage-crowd-management-booking-issues-4477522)
-- [ಈ ದಿನದ ಪ್ರಮುಖ 10 ಸುದ್ದಿಗಳು: ಭಾನುವಾರ, 20 ಡಿಸೆಂಬರ್ 2026](https://www.prajavani.net/news/india-news/top-ten-news-december-twenty-sunday-4477430)
-- [ತಿರುವನಂತಪುರ: ಬಾಲಕಿ ಮೇಲೆ ಅತ್ಯಾಚಾರ ಆರೋಪ, ಒಬ್ಬನ ಬಂಧನ](https://www.prajavani.net/news/india-news/thiruvananthapuram-minor-girl-rape-arrest-4477390)
 
 **eedina**
 - [ಹಾವೇರಿ‌ | ಸವಣೂರ ತಾಲ್ಲೂಕು ಪ್ರತ್ಯೇಕ ವಿಧಾನ ಸಭಾ ಕ್ಷೇತ್ರ ಆಗುವವರೆಗೂ ಹೋರಾಟ: ಚನ್ನಬಸವ ಮಹಾಸ್ವಾಮೀಜಿ](https://eedina.com/?p=1002966)
@@ -151,35 +150,35 @@
 - [ರಾಯಚೂರು | ಮೀಸಲಾತಿ ಹೆಚ್ಚಳಕ್ಕೆ ಕೇಂದ್ರ ಸರಕಾರ ಬದ್ಧತೆ ಪ್ರದರ್ಶಿಸಲಿ: ಅಂಬಣ್ಣ ಅರೋಲಿ ಆಗ್ರಹ](https://eedina.com/?p=1002766)
 
 ## Cross-source trending keywords (derived from headlines above)
-- India (4.5)
+- India (5.5)
 - Hyderabad (2.9)
+- Congress (2.9)
 - Indian (2.9)
-- Lockheed (2.6)
-- Congress (2.6)
 - Delhi (2.6)
 - Canada (2.6)
-- What (2.2)
 - PM Modi (2.0)
+- Probe (1.9)
 - Gujarat (1.9)
 - Karnataka (1.9)
-- Like (1.6)
+- Trade (1.6)
+- Arrest (1.6)
 - Bengal (1.6)
-- lakh (1.5)
-- Chhattisgarh (1.3)
+- Haryana (1.6)
+- crore (1.5)
 
 ## NewsAPI top headlines (India)
 
 ## GNews top headlines (India)
-- [Bank of Maharashtra fraud: OTP, ‘maker-checker’ system tampered; 1,113 transactions made to accounts in 57 banks](https://www.thehindu.com/news/national/maharashtra/bank-of-maharashtra-fraud-otp-maker-checker-system-tampered-1113-transactions-made-to-accounts-in-57-banks/article71837595.ece)
-- [Avengers Doomsday Box Office Collections: Marvel superhero epic soars to Rs. 322 Cr in three days in India](https://www.pinkvilla.com/entertainment/box-office/avengers-doomsday-box-office-collections-marvel-superhero-epic-soars-to-rs-322-cr-in-three-days-in-india-1407026)
-- [Manoj Jarange: भाजप मराठ्यांच्या मुळावर उठलाय, कोणी गाडी दिली तर चौकशी लावता, कोणाकोणाला ईडी लावणार? मराठ्यांचे डोकं फिरले तर...; मनोज जरांगे संतापले, सुरेश धसांनाही सुनावलं](https://marathi.abplive.com/news/politics/manoj-jarange-patil-criticized-maharashtra-government-devendra-fadnavis-suresh-dhas-eknath-shinde-radhakrishna-vikhe-patil-hunger-strike-second-day-at-patoda-beed-maratha-reservation-1448512)
-- [Multan Sultans table reported AUD 23.2 million offer for Travis Head](https://www.cricbuzz.com/cricket-news/141368/multan-sultans-table-reported-aud-232-million-offer-for-travis-head)
-- [India Gold Import: দেশেই মাটির নীচে রাশি রাশি গোল্ড, তাও কেন বিদেশ থেকে ৮০০ টন সোনা আমদানি করে ভারত?](https://bangla.aajtak.in/utility/story/why-india-not-mining-gold-import-800-ton-every-year-abk-1489860-2026-12-20)
-- [Mimi Chakraborty Marriage: 'সিঁদুর, শাঁখা-পলা কই'? 'নোয়া নেই কেন'? সদ্য বিবাহিত মিমির সাজ দেখে প্রশ্ন নেটিজেনদের](https://bangla.aajtak.in/cinema-and-tv-serial-news/story/tollywood-actress-mimi-chakraborty-in-tandob-premiere-after-marriage-why-she-not-wear-sindoor-asks-netizen-sum-1489859-2026-12-20)
-- [Bigg Boss Rohit: బిగ్ బాస్ గ్రాండ్ ఫినాలేకి రోహిత్‌కి నో ఎంట్రీ.. మ్యాటర్ లాయర్ వరకూ వెళ్లిందా?](https://telugu.samayam.com/tv/bigg-boss-telugu/rohit-naidu-missing-from-the-bigg-boss-10-telugu-grand-finale-promo/articleshow/136890994.cms)
-- [മമ്മൂട്ടി മട്ടാഞ്ചേരി മാഫിയയിലെത്തി](https://janayugomonline.com/mammootty-arrived-at-mattancherry-mafia/)
-- [‘ഇഷ്ടമായിരുന്നു നിന്നെ’: മുറിയിൽ‌ കത്ത്; നിർണായകമായി മൊബൈൽ ഫോൺ; ബിനുവിന്റെ മൃതദേഹം കഷണങ്ങളാക്കി ഉപേക്ഷിച്ചു](https://www.manoramaonline.com/news/latest-news/2026/12/20/perumbavoor-pulluvazhi-mutilated-body-case-arrest.html)
-- [Ceer Exobot: 3 मीटर लंबे दरवाजे, 48 इंच की स्क्रीन, भारत आ रही सऊदी की धांसू SUV](https://www.aajtak.in/auto/news/photo/ceer-exobot-saudi-arabian-electric-suv-design-patented-in-india-auaw-2726513-2026-12-20)
+- [UPPSC PCS-J 2026: விண்ணப்பம் செய்ய கடைசி நாள்! நிராகரிப்பைத் தவிர்க்க இந்த தவறுகளை செய்யாதீங்க!](https://tamil.careerindia.com/news/uppsc-pcs-j-2026-application-deadline-last-date-payment-tips-avoid-rejection-011-11893.html)
+- [Diljit Doshanjh: বাংলায় আর ১ সপ্তাহ থাকলে... কী হতে পারে দিলজিতের সঙ্গে?](https://bengali.indianexpress.com/photos/diljit-dosanjh-kolkata-concert-bengal-love-12930166)
+- [Sonia Gandhi FIR: സോണിയ ഗാന്ധിക്കെതിരായ വോട്ടർ പട്ടിക കേസ്; പ്രതിരോധവുമായി കോൺഗ്രസ്, അന്വേഷണം ഊർജിതമാക്കി ദില്ലി പൊലീസ്](https://malayalam.timesnownews.com/news/sonia-gandhi-fir-row-congress-says-first-vote-was-in-1989-article-156703191)
+- [டிச.26 இல் எந்தெந்த மாவட்டங்களில் கனமழை பெய்ய வாய்ப்பு? - வானிலை ஆய்வு மையம் அளித்த அப்டேட்](https://www.etvbharat.com/ta/state/dec-26th-tamilnadu-heavy-rain-districts-details-regional-meteorological-centre-tns26122002921)
+- [தங்க நகைக்கடன் நோட்டீஸ்: வாடிக்கையாளர்கள், வங்கிகள் பாதிக்கபடாமல் இருக்க வல்லுநர் கூறும் யோசனைகள் என்ன?](https://www.etvbharat.com/ta/business/gold-loan-auction-notice-after-price-crash-experts-thinks-borrowers-need-more-time-tns26122001652)
+- [दो महिलाओं ने 15 दुर्लभ पक्षियों को सिखाई उड़ान, 2000 KM का सफर, 300 साल बाद यूरोप में फिर बसाने की कोशिश](https://www.aajtak.in/science/photo/austria-human-mothers-northern-bald-ibis-migration-conservation-spain-2026-2726584-2026-12-20)
+- [Sai Rajesh : టికెట్ రేట్ల ఇష్యూ.. నిర్మాతలకు గట్టి కౌంటర్ ఇచ్చిన సాయి రాజేష్.. మన దగ్గర బొక్కలు పెట్టుకొని..](https://www.10tv.in/telugu-news/movies/sai-rajesh-fires-on-ticket-rates-hike-sy-1172037.html)
+- [Stocks to Watch: સોમવાર 21 ડિસેમ્બરે આ 14 શેરો પર રહેશે ખાસ નજર, Bank of Maharashtra થી લઈને Patanjali Foods સુધીના મોટા અપડેટ્સ](https://gujarati.moneycontrol.com/news/markets/stocks-to-watch-21-december-14-shares-bank-of-maharashtra-patanjali-foods-2056343.html)
+- [ശബരിമല തീർഥാടനം സാധാരണ യാത്രയല്ല; വീഴ്ചകൾക്ക് സർക്കാർ ഉത്തരവാദിത്തം ഏറ്റെടുക്കണമെന്ന് പിണറായി വിജയൻ](https://www.manoramaonline.com/news/latest-news/2026/12/20/pinarayi-vijayan-responds-over-sabarimala-pilgrimage-crisis.html)
+- [50% உயிரிழப்பு, தடுப்பூசி இல்லை: காங்கோவை உலுக்கும் எபோலா போர் நிறுத்தம் கோரும் உலக சுகாதார நிறுவனம்!](https://viduthalai.in/228006/50-%E0%AE%89%E0%AE%AF%E0%AE%BF%E0%AE%B0%E0%AE%BF%E0%AE%B4%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%81-%E0%AE%A4%E0%AE%9F%E0%AF%81%E0%AE%AA%E0%AF%8D%E0%AE%AA%E0%AF%82%E0%AE%9A%E0%AE%BF-%E0%AE%87%E0%AE%B2/)
 
 ## X (Twitter) trending topics — India
 _Skipped — set TWITTER_BEARER_TOKEN in .env to enable. Note: GET /1.1/trends/place requires a paid X API tier (Basic or higher)._
