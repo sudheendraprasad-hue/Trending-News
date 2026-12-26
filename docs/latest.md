@@ -1,41 +1,41 @@
-# India Trending Report — 2026-12-25 20:58:07
+# India Trending Report — 2026-12-26 00:51:01
 
 ## Google Trends (India) — top trending searches
-1. [ajay singh spicejet](https://trends.google.com/trending/rss?geo=IN)
-2. [last christmas](https://trends.google.com/trending/rss?geo=IN)
-3. [nfl](https://trends.google.com/trending/rss?geo=IN)
-4. [punjab congress candidates](https://trends.google.com/trending/rss?geo=IN)
-5. [werwulf](https://trends.google.com/trending/rss?geo=IN)
-6. [नसीरुद्दीन शाह](https://trends.google.com/trending/rss?geo=IN)
-7. [epfo provident fund amnesty extension](https://trends.google.com/trending/rss?geo=IN)
-8. [celtics vs heat](https://trends.google.com/trending/rss?geo=IN)
-9. [nishikant dubey](https://trends.google.com/trending/rss?geo=IN)
-10. [al](https://trends.google.com/trending/rss?geo=IN)
+1. [aus बनाम nz](https://trends.google.com/trending/rss?geo=IN)
+2. [nothing](https://trends.google.com/trending/rss?geo=IN)
+3. [விருச்சிகம்](https://trends.google.com/trending/rss?geo=IN)
+4. [steve smith](https://trends.google.com/trending/rss?geo=IN)
+5. [आज तक](https://trends.google.com/trending/rss?geo=IN)
+6. [cameron green](https://trends.google.com/trending/rss?geo=IN)
+7. [travis head](https://trends.google.com/trending/rss?geo=IN)
+8. [kyle jamieson](https://trends.google.com/trending/rss?geo=IN)
+9. [jack clayton](https://trends.google.com/trending/rss?geo=IN)
+10. [australia vs new zealand](https://trends.google.com/trending/rss?geo=IN)
 
 ## Latest headlines by outlet
 **Times of India**
-- [US doubles EB-1 green card processing time: What it means for Indians](https://timesofindia.indiatimes.com/world/us/us-doubles-eb-1-green-card-processing-time-why-indian-professionals-may-face-longer-waits/articleshow/137040768.cms)
-- [NTA introduces lifetime registration for its exams](https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms)
-- [India seeks Bangladesh nod to move 8 stranded freight trains; further loading suspended](https://timesofindia.indiatimes.com/india/india-seeks-bangladesh-nod-to-move-8-stranded-freight-trains-further-loading-suspended/articleshow/137048342.cms)
-- [US tax credit curbs could affect several H-1B visa holders; lawsuit challenges IRS rule](https://timesofindia.indiatimes.com/nri/us-canada-news/us-tax-credit-curbs-could-affect-several-h-1b-visa-holders-lawsuit-challenges-irs-rule/articleshow/137048946.cms)
-- [NEET-PG merit-based entry on table amid 20k vacancies](https://timesofindia.indiatimes.com/india/neet-pg-merit-based-entry-on-table-amid-20k-vacancies/articleshow/137048911.cms)
+- [Akhilesh pitches for ‘Ahir PM’, day after Rahul’s ‘I don’t care’ remark](https://timesofindia.indiatimes.com/india/akhilesh-pitches-for-ahir-pm-day-after-rahuls-i-dont-care-remark/articleshow/137049048.cms)
+- [Pakistan shuts Al Jazeera office over coverage of Reko Diq mine attack](https://timesofindia.indiatimes.com/world/pakistan/pakistan-shuts-al-jazeera-office-over-coverage-of-reko-diq-mine-attack-in-balochistan/articleshow/137049008.cms)
+- [J&K influencer held for fake blasphemy clip](https://timesofindia.indiatimes.com/india/jk-influencer-held-for-fake-blasphemy-clip/articleshow/137050752.cms)
+- [Pak keeper who fled to London mid-series due to death threats announces retirement](https://timesofindia.indiatimes.com/sports/cricket/news/pakistan-wicketkeeper-who-abandoned-team-fled-to-london-mid-series-due-to-alleged-death-threats-now-retires-from-cricket/articleshow/137042467.cms)
+- [Sheikh Hasina set to return on Dec 28, Bangladesh on high alert](https://timesofindia.indiatimes.com/world/south-asia/sheikh-hasina-set-to-return-on-dec-28-bangladesh-on-high-alert/articleshow/137050817.cms)
 - [H-1B approvals and denial rates for Amazon, Google, TCS, Infosys, Tesla & 20 others](https://timesofindia.indiatimes.com/technology/tech-news/approved-h-1b-visa-petitions-and-denial-rates-for-new-hirings-by-amazon-google-tcs-infosys-tesla-and-20-other-companies/articleshow/137041139.cms)
-- [Scottish landlady said she lived with tenant; tribunal orders her to pay £1,500](https://timesofindia.indiatimes.com/world/uk/a-scottish-landlady-said-she-lived-in-the-house-where-she-rented-out-a-room-so-she-did-not-need-to-protect-his-750-deposit-a-tribunal-found-she-visited-about-once-a-month-and-ordered-her-to-pay-him-1500/articleshow/137039145.cms)
-- [JEE-M aspirants who opt out by Dec 28 will get 80% fee refund](https://timesofindia.indiatimes.com/india/jee-m-aspirants-who-opt-out-by-dec-28-will-get-80-fee-refund/articleshow/137048873.cms)
+- [New Jersey woman used mother's $180k to buy home; court upholds order to sell](https://timesofindia.indiatimes.com/world/us/a-new-jersey-daughter-used-180000-of-her-mothers-money-to-buy-a-retirement-townhouse-but-put-the-title-in-her-own-name-judges-have-upheld-an-order-to-sell-it-for-the-benefit-of-four-granddaughters/articleshow/137009470.cms)
+- [NTA introduces lifetime registration for its exams](https://timesofindia.indiatimes.com/india/nta-introduces-lifetime-registration-for-its-exams/articleshow/137048881.cms)
 - [Kevin O'Leary against US chip export ban to China; suggests which chips to allow](https://timesofindia.indiatimes.com/technology/tech-news/canadian-billionaire-kevin-oleary-does-not-agree-with-us-banning-chips-export-to-china-suggests-which-chips-companies-should-be-allowed-to-sell-says-america-needs-to-focus-its-attention-on-/articleshow/137039053.cms)
-- [It’s official! Bharat Forge-led consortium confirms getting Rs 15k crore AMCA project](https://timesofindia.indiatimes.com/defence/news/its-official-bharat-forge-led-consortium-confirms-it-has-won-rs-15k-cr-amca-project-will-form-new-co/articleshow/137046888.cms)
+- [5.5-magnitude earthquake strikes Indonesia](https://timesofindia.indiatimes.com/world/rest-of-world/5-5-magnitude-earthquake-strikes-indonesias-sulawesi-island/articleshow/137050863.cms)
 
 **NDTV**
+- [Bangladesh Tightens Security Ahead Of Sheikh Hasina's New Return Date](https://www.ndtv.com/world-news/bangladesh-tightens-security-ahead-of-ousted-pm-hasinas-new-return-date-12513495#publisher=newsstand)
+- [Iran Claims 2 More Oil Tankers Explode In Strait Of Hormuz](https://www.ndtv.com/world-news/iran-claims-2-more-oil-tankers-explode-in-strait-of-hormuz-12513534#publisher=newsstand)
+- [Man Shot Dead In Patna, Probe Underway](https://www.ndtv.com/india-news/man-shot-dead-in-patna-probe-underway-12513517#publisher=newsstand)
+- [Russian Missiles Target Kyiv After Christmas Truce Ends](https://www.ndtv.com/world-news/russian-missiles-target-kyiv-after-christmas-truce-ends-12513514#publisher=newsstand)
+- [UP Man Kills Wife Over Affair Suspicion, Then Son Who Witnessed Murder](https://www.ndtv.com/india-news/up-man-kills-wife-over-affair-suspicion-then-kills-son-who-witnessed-murder-12513471#publisher=newsstand)
 - [Al Jazeera Slams Pakistan Ban As "Serious Escalation"](https://www.ndtv.com/world-news/al-jazeera-slams-pakistan-ban-as-serious-escalation-12513446#publisher=newsstand)
 - [Red Alert Issued For Heavy Snowfall In Himachal's Lahaul-Spiti, Kinnaur](https://www.ndtv.com/india-news/red-alert-issued-for-heavy-snowfall-in-himachals-lahaul-spiti-kinnaur-12513423#publisher=newsstand)
 - ['Sickos': Trump Targets 'Illegal Immigrants' In Christmas Message](https://www.ndtv.com/world-news/sickos-trump-targets-illegal-immigrants-in-christmas-message-12513398#publisher=newsstand)
 - [4 Burnt To Death As Rajasthan Roadways Bus Drags Car, Hits Transformer](https://www.ndtv.com/india-news/4-charred-to-death-as-rajasthan-roadways-bus-drags-car-hits-transformer-12513384#publisher=newsstand)
 - [After Bengal Mine Blast, Chinakuri Workers Stare At Another Existential Crisis](https://www.ndtv.com/india-news/in-bengal-mine-blast-workers-who-survive-face-another-existential-threat-12501096#publisher=newsstand)
-- [Cleaner Drags Woman Into Toilet, Sexually Assaults Her On Unchahar Express](https://www.ndtv.com/india-news/cleaner-drags-woman-into-moving-trains-toilet-sexually-assaults-her-12513074#publisher=newsstand)
-- [Elon Musk's Love-Hate Relationship With Nvidia Boss Jensen Huang](https://www.ndtv.com/world-news/elon-musks-love-hate-relationship-with-nvidia-boss-jensen-huang-12513355#publisher=newsstand)
-- ["Dangerous Escalation": Kuwait Condemns Drone Attack From Iraqi Territory](https://www.ndtv.com/world-news/dangerous-escalation-kuwait-condemns-drone-attack-from-iraqi-territory-12513394#publisher=newsstand)
-- [On Congress' First List Of Candidates, Old Guard And Dynasties Rule, Turncoats Cash In](https://www.ndtv.com/india-news/old-guard-rules-turncoats-cash-in-political-dynasties-get-a-boost-big-guns-left-waiting-12513388#publisher=newsstand)
-- [Pakistan Revokes Al Jazeera Office Permits Over Coverage Of Balochistan Mine Attack](https://www.ndtv.com/world-news/pakistan-revokes-al-jazeera-office-permits-over-coverage-of-balochistan-mine-attack-12513387#publisher=newsstand)
 
 **Hindustan Times**
 - [BSF on high alert ahead of Sheikh Hasina’s proposed return to Bangladesh](https://www.hindustantimes.com/india-news/bsf-on-high-alert-ahead-of-sheikh-hasina-s-proposed-return-to-bangladesh-101798217744047.html)
@@ -49,21 +49,33 @@
 - [Congress announces first list of 51 candidates for Punjab Assembly election 2027](https://www.hindustantimes.com/india-news/congress-announces-first-list-of-51-candidates-for-punjab-assembly-election-2027-101798212826694.html)
 - [Shots fired outside BJP leader Rajesh Pradhan's Rohtak office; 22-year-old injured](https://www.hindustantimes.com/india-news/shots-fired-outside-bjp-leader-rajesh-pradhans-rohtak-office-22-year-old-injured-101798210170965.html)
 
-**Vijay Karnataka** — _unavailable_
+**Vijay Karnataka**
+- [ಡಿಕೆ ಶಿವಕುಮಾರ್ ಕನಕಪುರ ಸ್ಪರ್ಧೆ ಸವಾಲು: ಶೀಘ್ರದಲ್ಲೇ ತೀರ್ಮಾನ ಎಂದ ಎಚ್‌ಡಿ ಕುಮಾರಸ್ವಾಮಿ, ಗಟ್ಟಿ ಬಂಡೆಗಳ ಠಕ್ಕರ್‌ ಫಿಕ್ಸ್?](https://vijaykarnataka.com/news/karnataka/hd-kumaraswamy-hits-back-dk-shivakumar-over-kanakapura-contest-challenge-for-2028-polls/articleshow/137041438.cms)
+- [ಬೆಂಗಳೂರು ಏರ್‌ಪೋರ್ಟ್‌ಗೆ ಹೊಸ 100 ಅಡಿ ರಸ್ತೆ; 9 ಗ್ರಾಮಗಳ ಮೂಲಕ ನಿರ್ಮಾಣಕ್ಕೆ ಚಾಲನೆ; 20 ಎಕರೆ ಭೂಸ್ವಾಧೀನಕ್ಕೆ ಅಧಿಸೂಚನೆ](https://vijaykarnataka.com/news/bengaluru-city/new-100-foot-road-to-bengaluru-airport-initiated-notification-issued-land-acquisition-of-20-acres/articleshow/137037843.cms)
+- [ಕೊಯಮತ್ತೂರು ಟೆಕ್ಕಿ ಶಿರಚ್ಛೇದ ಪ್ರಕರಣ: ಆರೋಪಿ ಬಾಯ್‌ಫ್ರೆಂಡ್‌ ಸಂಜಯ್‌ ಗೋವಾದಲ್ಲಿ ಸೆರೆ, ಮಾನವ ಸ್ವರೂಪಿ ರಕ್ಕಸ](https://vijaykarnataka.com/news/chennai/coimbatore-techie-murder-case-prime-suspect-boyfriend-sanjay-arrested-in-goa/articleshow/137045768.cms)
+- [ರಾಗಿ ಮುದ್ದೆ ಮಾತ್ರವಲ್ಲ, ರಾಗಿ ಅಪ್ಪಂ ಕೂಡ ಮಾಡಿ ನೋಡಿ; ಕೇರಳ ಶೈಲಿಯ ಸರಳ ರೆಸಿಪಿ](https://vijaykarnataka.com/lifestyle/home-decor/kerala-style-ragi-appam-recipe-healthy-ragi-breakfast/articleshow/137039926.cms)
+- [ಮೇಘಾಲಯದ ಅಕ್ರಮ ಕಲ್ಲುದ್ದಲು ಗಣಿಯಲ್ಲಿ ಸ್ಪೋಟ: 8 ಕಾರ್ಮಿಕರ ಸಾವು, ಬದುಕುಳಿದವರಿಗಾಗಿ ಶೋಧ ಕಾರ್ಯ ಆರಂಭ](https://vijaykarnataka.com/news/india/many-miners-killed-after-explosion-in-illegal-coal-mine-in-meghalaya-rescue-operation-begins/articleshow/137044585.cms)
+- [ಕಾಮನ್ ಮ್ಯಾನ್‌ ಧನುಷ್‌ಗೆ ಬಿಗ್ ಬಾಸ್ ಟ್ರೋಫಿ? : ಸೈಕಲ್‌ ಹಿಡಿದು ಬಂದವನಿಗೆ ಗೆಲುವಿನ ‘ಅಗ್ನಿಪರೀಕ್ಷೆ’ ಪಾಸ್‌ ಮಾಡಲು ಸಾಧ್ಯವೇ?](https://vijaykarnataka.com/tv/bigg-boss-kannada/is-it-possible-for-common-man-dhanush-manjunath-to-win-the-bigg-boss-kannada-season-13-trophy/articleshow/137047556.cms)
+- [ಸೀರೆ ಬಿಟ್ಟು ಮಾಡರ್ನ್ ಲುಕ್‌ನಲ್ಲಿ ಮಿಂಚಿದ ಜಹೀರ್ ಖಾನ್ ಪತ್ನಿ ಸಾಗರಿಕಾ ಘಾಟ್ಗೆ!](https://vijaykarnataka.com/lifestyle/fashion/zaheer-khan-wife-sagarika-ghatge-black-floral-embroidered-skirt-top-look/articleshow/136986693.cms)
+- [2026 ಅಖುರಥ ಸಂಕಷ್ಟ ಚತುರ್ಥಿ ಶುಭ ಮುಹೂರ್ತ, ಪೂಜೆ ವಿಧಾನ, ಮಂತ್ರ, ಆಚರಣೆಗಳು](https://vijaykarnataka.com/religion/festivals/akhuratha-sankashti-chaturthi-2026-date-and-time-puja-procedures-mantras-and-rituals/articleshow/137038487.cms)
+- [ಮೊಟ್ಟೆ ಆಲ್ಕೋಹಾಲ್ ಇಲ್ಲದ ಕ್ರಿಸ್‌ಮಸ್ ಪ್ಲಮ್ ಕೇಕ್ ಮಾಡಿ, ಮನೆಯಲ್ಲೇ ಸಿಗಲಿದೆ ಬೇಕರಿ ರುಚಿ!](https://vijaykarnataka.com/lifestyle/home-decor/eggless-alcohol-free-christmas-plum-cake-recipe/articleshow/136972643.cms)
+- [ಸ್ವಚ್ಛ ಸರ್ವೇಕ್ಷಣ 2026: ರಾಷ್ಟ್ರಮಟ್ಟದಲ್ಲಿ ಮೈಸೂರಿಗೆ 5ನೇ ಸ್ಥಾನ, ಕರ್ನಾಟಕದಲ್ಲಿ ನಂಬರ್ ಒನ್; ಟಾಪ್‌ ನಗರಗಳು ಯಾವೆಲ್ಲಾ?](https://vijaykarnataka.com/news/mysuru/swachh-survekshan-2026-mysuru-ranks-5th-nationally-and-1st-in-karnataka-which-are-top-cities/articleshow/137044417.cms)
 
 **The Hindu**
+- [NH-65 six-laning is a two-decade dream, say Uttam and Komatireddy](https://www.thehindu.com/news/national/telangana/nh-65-six-laning-is-a-two-decade-dream-say-uttam-and-komatireddy/article71857227.ece)
+- [Congress takes organisation beyond block level in Haryana for the first time](https://www.thehindu.com/news/national/haryana/congress-takes-organisation-beyond-block-level-in-haryana-for-the-first-time/article71856768.ece)
+- [India, Nepal committed to taking ties to new heights: Modi](https://www.thehindu.com/news/national/india-nepal-committed-to-taking-ties-to-new-heights-modi/article71854352.ece)
+- [Financial distress could be behind 33.5% decline in Muslim enrolment in educational institutions in J&K: Mirwaiz](https://www.thehindu.com/news/national/jammu-and-kashmir/financial-distress-could-be-behind-335-decline-in-muslim-enrolment-in-educational-institutions-in-jk-mirwaiz/article71857060.ece)
 - [Mehbooba says Kashmir’s apple, walnut industry ‘cannot be sacrificed at altar of geo-politics’](https://www.thehindu.com/news/national/jammu-and-kashmir/national-interest-protection-of-local-industries-cannot-be-subservient-to-foreign-policy-mehbooba/article71855867.ece)
 - [Energy Efficiency Services Limited, APEPDCL explore two battery-energy storage projects in Andhra Pradesh](https://www.thehindu.com/news/national/andhra-pradesh/energy-efficiency-services-limited-apepdcl-explore-two-battery-energy-storage-projects-in-andhra-pradesh/article71856237.ece)
 - [511 new buses of Rajasthan Roadways flagged off in Jaipur](https://www.thehindu.com/news/national/rajasthan/511-new-buses-of-rajasthan-roadways-flagged-off-in-jaipur/article71856671.ece)
 - [AP DSC-2026 exams to be held at 103 centres in five States from December 26](https://www.thehindu.com/news/national/andhra-pradesh/ap-dsc-2026-exams-to-be-held-at-103-centres-in-five-states-from-december-26/article71856526.ece)
 - [Devotee surge at Tirumala stretches waiting time for darshan up to 48 hours](https://www.thehindu.com/news/national/andhra-pradesh/devotee-surge-at-tirumala-stretches-waiting-time-for-darshan-up-to-48-hours/article71856945.ece)
 - [Officials from various districts in Karnataka camping in Bengaluru unauthorisedly for transfers or deputations](https://www.thehindu.com/news/national/karnataka/officials-from-various-districts-in-karnataka-camping-in-bengaluru-unauthorisedly-for-transfers-or-deputations/article71853949.ece)
-- [Union Minister J.P. Nadda recalls former Prime Minister Atal Bihari Vajpayee’s close association with Bengaluru](https://www.thehindu.com/news/national/karnataka/union-minister-jp-nadda-recalls-former-prime-minister-atal-bihari-vajpayees-close-association-with-bengaluru/article71857215.ece)
-- [JD(S) leader H.D. Kumaraswamy accepts Karnataka Chief Minister D.K. Shivakumar’s challenge to contest from Kanakapura, dares him to try contesting from elsewhere](https://www.thehindu.com/news/national/karnataka/jds-leader-hd-kumaraswamy-accepts-karnataka-chief-minister-dk-shivakumars-challenge-to-contest-from-kanakapura-dares-him-to-try-contesting-from-elsewhere/article71857188.ece)
-- [Entrepreneurs, innovators key to India’s transformation, says Vice-President C.P. Radhakrishnan](https://www.thehindu.com/news/national/karnataka/entrepreneurs-innovators-key-to-indias-transformation-says-vice-president-cp-radhakrishnan/article71856819.ece)
-- [VTU and Tata technologies sign MoU to establish skill centre in Kanakapura](https://www.thehindu.com/news/national/karnataka/vtu-and-tata-technologies-sign-mou-to-establish-skill-centre-in-kanakapura/article71857121.ece)
 
 **Livemint**
+- [Carnival in Brazil Faces Mpox Threat Amid Gaps in Vaccine Access](https://www.livemint.com/news/carnival-in-brazil-faces-mpox-threat-amid-gaps-in-vaccine-access-11798240751054.html)
+- [Finland’s Airspace Violated After It Says Dec. 23 Missile Was Russian](https://www.livemint.com/news/world/finlands-airspace-violated-after-it-says-dec-23-missile-was-russian-11798235685331.html)
 - [Why are Bengaluru airport posters calling Hampi ‘City of Ruins’ and Kodagu ‘Scotland of India’? Explained](https://www.livemint.com/news/india/why-are-bengaluru-airport-posters-calling-hampi-city-of-ruins-and-kodagu-scotland-of-india-explained-11798221564585.html)
 - [Railway’s ‘Crorepati’ ticket checker: He collected  ₹1 crore in fines in just 273 working days - Details](https://www.livemint.com/news/trends/railways-crorepati-ticket-checker-he-collected-1-crore-in-fines-in-just-273-working-days-details-11798219203107.html)
 - [Viksit Bharat by 2047 not a pipedream but a ‘realisable milestone’, says Sitharaman](https://www.livemint.com/news/india/viksit-bharat-by-2047-not-a-pipedream-but-a-realisable-milestone-says-sitharaman-11798218148822.html)
@@ -72,8 +84,6 @@
 - [Tukaram Mundhe’s Maha FDA suspends 16 licences;  ₹11L in banned products seized | Which food establishments faced action?](https://www.livemint.com/news/india/tukaram-mundhe-s-maha-fda-suspends-16-licences-11l-in-banned-products-seized-which-food-establishments-faced-action-11798210303034.html)
 - ['Palm Oil Free' labels misleading consumers? Food industry seeks regulatory intervention](https://www.livemint.com/news/india/palm-oil-free-labels-misleading-consumers-food-industry-seeks-regulatory-intervention-11798206252545.html)
 - [Why is Swiggy offering up to  ₹1,000 in rewards for scanning red objects? How to participate in the campaign](https://www.livemint.com/news/india/why-is-swiggy-offering-up-to-1-000-in-rewards-for-scanning-red-objects-how-to-participate-in-the-campaign-11798203545274.html)
-- [Could you get 45 days of paid leave for your parents? Raghav Chadha backs Sacred Bond Bill in Rajya Sabha](https://www.livemint.com/news/india/could-you-get-45-days-of-paid-leave-for-your-parents-raghav-chadha-backs-sacred-bond-bill-in-rajya-sabha-11798201757293.html)
-- [PM to meet chief secretaries, boosting state growth tops agenda](https://www.livemint.com/news/india/pm-to-meet-chief-secretaries-to-push-stronger-state-growth-finances-11798192837812.html)
 
 **Moneycontrol** — _unavailable_
 
@@ -90,6 +100,8 @@
 - [ಅಮೆರಿಕದ ಉದ್ಯೋಗ ಹೊರಗುತ್ತಿಗೆಯನ್ನು ಗುರಿಯಾಗಿಸಿದ ಟ್ರಂಪ್: ಭಾರತದ 100 ಶತಕೋಟಿ ಡಾಲರ್ ವಲಯಕ್ಕೆ ಹೊಡೆತ](https://www.varthabharati.in/international/trump-targets-us-job-outsourcing-2301557)
 
 **Asianet Kannada**
+- [ಪತ್ನಿ ಅನುಷ್ಕಾ, ಮಕ್ಕಳ ಜೊತೆ ಕಬಿನಿಗೆ ಬಂದ ಕೊಹ್ಲಿ, ಎರಡೇ ದಿನದ ರೆಸಾರ್ಟ್ ಬಾಡಿಗೆ ಕೇಳಿದ್ರೆ ಶಾಕ್ ಆಗ್ತೀರಾ!](https://kannada.asianetnews.com/karnataka-districts/virat-kohli-pays-rs-65-lakh-for-two-day-luxury-resort-stay-in-kabini-with-anushka-and-kids-rav/articleshow-v8tfnra)
+- [ನಾಳೆ ಬೆಂಗಳೂರಲ್ಲಿ ಎಸ್ಸಿ ಎಸ್ಟಿ ಮೀಸಲಾತಿ ರಕ್ಷಣೆಗೆ ಬೃಹತ್ ಹೋರಾಟ: ಪ್ರತಿಭಟನೆಯಲ್ಲಿ ಮಾಜಿ ಸಿಎಂ, ಖ್ಯಾತ ನಟ ಭಾಗಿ ಸಾಧ್ಯತೆ](https://kannada.asianetnews.com/state/massive-protest-in-bengaluru-tomorrow-for-the-protection-of-sc-st-reservation-rav/articleshow-nry7yg1)
 - [ರಾತ್ರಿ ಮಲಗುವಾಗ ಬಾಯಿಯಲ್ಲಿ ಏಲಕ್ಕಿ ಇಟ್ಟುಕೊಳ್ಳುವುದರಿಂದ ಏನು ಲಾಭ? ಆರೋಗ್ಯ ತಜ್ಞರು ಹೇಳುವುದೇನು!](https://kannada.asianetnews.com/cricket-sports/cardamom-benefits-at-night-digestion-bad-breath-sleep-health-tips-san/articleshow-3tpeswv)
 - [Cucumber chapati recipe: ಸೌತೆಕಾಯಿಂದ ಮಾಡಿದ ಈ ಚಪಾತಿ ಹತ್ತಿಯಂತೆ ಮೃದುವಾಗಿರುತ್ತೆ, ದಿನವಿಡೀ ಫ್ರೆಶ್ ಆಗಿರುತ್ತೆ](https://kannada.asianetnews.com/food/super-tasty-cucumber-chapati-recipe-for-weight-loss/articleshow-00guahh)
 - [ಕ್ರಿಸ್ಮಸ್ ಸಂಭ್ರಮದಲ್ಲೂ ಕುಟುಂಬದ ನೆನಪು: ಪತ್ನಿ-ಮಕ್ಕಳನ್ನು ನೆನೆದು ಗೌತಮ್ ಗಂಭೀರ್ ಭಾವುಕ ಪೋಸ್ಟ್!](https://kannada.asianetnews.com/cricket-sports/gautam-gambhir-christmas-post-family-india-sri-lanka-t20-australia-test-san/articleshow-truzs4e)
@@ -98,8 +110,6 @@
 - [Almonds: ನೆನೆಸಿದ ಬಾದಾಮಿ ಅಥವಾ ಒಣ ಬಾದಾಮಿ ಯಾವುದು ಆರೋಗ್ಯಕ್ಕೆ ಹೆಚ್ಚು ಒಳ್ಳೆಯದು?](https://kannada.asianetnews.com/food/raw-versus-soaked-almonds-which-is-healthier-for-daily-diet-to-know-here/articleshow-urpzz78)
 - [ಕ್ರಿಸ್ಮಸ್ ಸಂಭ್ರಮದಲ್ಲಿ ರಣಬೀರ್-ಆಲಿಯಾ ಜೋಡಿ: ಮಗಳು ರಾಬಾ ಜೊತೆಗಿನ ಫೋಟೊಗಳು ವೈರಲ್!](https://kannada.asianetnews.com/tv-talk/alia-bhatt-ranbir-kapoor-raha-christmas-celebration-photos-love-and-war-san/articleshow-mtlgm7s)
 - [‘ಪುಷ್ಪ 3: ದಿ ವೈಲ್ಡ್ ಫೈರ್’ ಶೂಟಿಂಗ್ ಯಾವಾಗ? ಅಲ್ಲು ಅರ್ಜುನ್ ಸಿನಿಮಾ ಬಗ್ಗೆ ಹೊರಬಿತ್ತು ಹೊಸ ಮಾಹಿತಿ!](https://kannada.asianetnews.com/entertainment/pushpa-3-shooting-timeline-delayed-as-allu-arjun-and-sukumar-commit-to-other-big-projects-gvd/articleshow-m7723dm)
-- [ಭರ್ಜರಿ ಗಂಡು, ನಜುಂಡಿ ಕಲ್ಯಾಣ ಅಲ್ಲ; ಹಾಸ್ಯದಿಂದಲೇ ಒಂದು ವರ್ಷವನ್ನೂ ಮೀರಿ ಥಿಯೇಟರ್ ಆಳಿದ ಕನ್ನಡ ಚಿತ್ರವಿದು!](https://kannada.asianetnews.com/sandalwood/gajapathi-garvabhanga-kannada-comedy-movie-ran-for-one-year-in-theaters/articleshow-549i1ag)
-- [Saraswati Chandra: ತಾಯಿ-ಮಗಳ ಮಧ್ಯೆ ಮುಚ್ಚಿಟ್ಟ ಸಂಬಂಧ, ಸರಸ್ವತಿ ಹಿಂದೆ ಬಿದ್ದ ಹ್ಯಾಂಡ್‌ಸಮ್ ಹಂಕ್ ಚಂದು!](https://kannada.asianetnews.com/tv-talk/a-daughter-longing-for-her-mother-love-in-saraswati-chandra-kannada-serial-in-colors-kannada-at-9-30-pm/articleshow-mszqa0n)
 
 **News18 Kannada** — _unavailable_
 
@@ -116,12 +126,16 @@
 - [ಅಂಗನವಾಡಿ ಕಾರ್ಯಕರ್ತೆಯರ ಸಂಧಾನ ವಿಫಲ: ಖಚಿತ ಭರವಸೆಗೆ ಪಟ್ಟು; ಬ್ಲಾಕ್‌ಮೇಲ್ ಬೇಡ ಎಂದ ಸಿಎಂ](https://tv9kannada.com/karnataka/anganwadi-workers-protest-continues-as-talks-fail-cm-says-dont-blackmail-the-government-1277365.html)
 
 **Prajavani**
-- [‘28ಕ್ಕೆ ಬಾಂಗ್ಲಾಕ್ಕೆ ಮರಳುವ ಹಸೀನಾ’](https://www.prajavani.net/news/world-news/sheikh-hasina-return-bangladesh-awami-league-4488858)
-- [ಸಹದ್ಯೋಗಿಗೆ ತಡರಾತ್ರಿ ವಾಟ್ಸ್ ಆ್ಯಪ್ ಕರೆ; ಜಿಲ್ಲಾ ಆಯುಷ್ ಅಧಿಕಾರಿ ಅಮಾನತು](https://www.prajavani.net/district/bagalkot/bagalkot-ayush-officer-suspended-for-harassing-female-colleague-4489341)
-- [ಕಲ್ಲಿದ್ದಲು ಗಣಿಯಲ್ಲಿ ಸ್ಫೋಟ; 5 ಸಾವು](https://www.prajavani.net/news/india-news/meghalaya-illegal-coal-mine-blast-workers-trapped-4488703)
-- [ಲೈಂಗಿಕ ದೌರ್ಜನ್ಯದಿಂದ ಬಾಲಕಿಗೆ ಜನಿಸಿದ ಮಗು ಮಾರಾಟ; ಪತಿ ಸೇರಿ 7 ಆರೋಪಿಗಳ ಬಂಧನ](https://www.prajavani.net/district/davanagere/davanagere-minor-girl-child-trafficking-arrest-pocso-case-4489245)
-- [ಬಾಲಕನಿಗೆ ಬೈಕ್ ನೀಡಿದ ಮಾಲೀಕನಿಗೆ ನ್ಯಾಯಾಂಗ ಬಂಧನ, ₹ 25 ಸಾವಿರ ದಂಡ!](https://www.prajavani.net/district/kalaburagi/minor-driving-bike-owner-fined-and-arrested-kalaburagi-4489266)
-- [ಚೀನಾಕ್ಕೆ ಕಂಪ್ಯೂಟರ್ ಚಿಪ್ ನಿರ್ಬಂಧಿಸುವ ಕಾಯ್ದೆಗೆ ಸಹಿ ಹಾಕುವೆ: ಟ್ರಂಪ್](https://www.prajavani.net/news/india-news/trump-signs-china-computer-chip-ban-bill-4488694)
+- [ಸುಭಾಷಿತ: ಕನ್‌ಫ್ಯೂಷಿಯಸ್‌](https://www.prajavani.net/op-ed/subhashita/confucius-subhashita-quotes-4488929)
+- [ಉತ್ತರ ಪ್ರದೇಶ: ಬಿಜೆಪಿಗೆ ‘ಹಿಂದುತ್ವ’ವೇ ಅಸ್ತ್ರ?](https://www.prajavani.net/news/india-news/uttar-pradesh-bjp-election-hindutva-strategy-yatra-4488865)
+- [ರಾಜಕಾರಣದ ಹಾವು–ಏಣಿ ಆಟ](https://www.prajavani.net/columns/janaraajkaarana/india-politics-assembly-elections-constitutional-amendment-4489054)
+- [75 ವರ್ಷಗಳ ಹಿಂದೆ: ಜಾತೀಯವಾದವನ್ನು ಅಳಿಸಿಹಾಕಿ –ನೆಹರೂ](https://www.prajavani.net/op-ed/prajavani-archive/nehru-hubli-speech-casteism-anniversary-4489050)
+- [ಸಂಕಲ್ಪ ಈಡೇರಿದೆ; ಮತ್ತಷ್ಟು ಓದಬೇಕು: ಯುಪಿಎಸ್‌ಸಿ ರ‍್ಯಾಂಕ್‌ ವಿಜೇತ](https://www.prajavani.net/district/web-exclusive/kolar-youth-varun-gowda-clears-upsc-exam-ips-success-story-4489199)
+- [Pv Web Exclusive: ಇತಿಹಾಸ ಸಾರುತ್ತಿದೆ ‘ಗೋಥಿಕ್’ ಶೈಲಿಯ ಪುರಾತನ ಚರ್ಚ್‌](https://www.prajavani.net/district/web-exclusive/gubbi-william-arthur-church-gothic-architecture-history-4489153)
+- [25 ವರ್ಷಗಳ ಹಿಂದೆ: ಹೊನ್ನಾಳಿ ಬಿಜೆಪಿ ಅಧ್ಯಕ್ಷ ರೇಣುಕಾಚಾರ್ಯ ಬಂಧನ](https://www.prajavani.net/op-ed/prajavani-archive/honnali-bjp-president-renukacharya-arrest-anniversary-4489051)
+- [ಡಿಕೆಶಿ ಪರ್ವ ಆರಂಭ, ಮಸೂದೆಯಲ್ಲಿ ಕನ್ನಡದ ಬಿಂಬ](https://www.prajavani.net/explainer/detail/karnataka-politics-year-round-up-dk-shivakumar-cm-4488687)
+- [ಪಿವಿ ಡಿಜಿಟಲ್‌ನ ವರ್ಷದ ಹೆಮ್ಮೆ: ಸಂಕಲ್ಪವೆಂಬ ನಿರಂತರ ಕನಸು...](https://www.prajavani.net/district/web-exclusive/baraguru-ramachandrappa-cinema-literature-plans-4489185)
+- [ಚಿನಕುರುಳಿ ಕಾರ್ಟೂನು: 2026ರ ಡಿಸೆಂಬರ್‌ 26, ಶನಿವಾರ](https://www.prajavani.net/news/cartoons/chinakurali-cartoon-december-saturday-4488928)
 
 **eedina**
 - [ಉಡುಪಿ | ಮೌನ ಮುರಿದು ನ್ಯಾಯಕ್ಕಾಗಿ ಧ್ವನಿಯೆತ್ತಲು ಯುವಜನರಿಗೆ ಕರೆ: ಸಾಲಿಡಾರಿಟಿ ಯೂತ್ ಮೂವ್‌ಮೆಂಟ್‌ನಿಂದ ಜಾಥ](https://eedina.com/?p=1005143)
@@ -136,35 +150,35 @@
 - [ವಿವಾಹಿತೆಯ 23 ವಾರಗಳ ಗರ್ಭಪಾತಕ್ಕೆ ಬಾಂಬೆ ಹೈಕೋರ್ಟ್ ತ್ರಿಸದಸ್ಯ ಪೀಠ ಅನುಮತಿ](https://eedina.com/?p=1005131)
 
 ## Cross-source trending keywords (derived from headlines above)
-- India (5.2)
-- Bengaluru (3.9)
-- What (2.6)
-- Bangladesh (2.6)
+- India (3.9)
+- Bangladesh (2.9)
+- Congress (2.6)
 - Jaipur (2.6)
-- Kanakapura (2.6)
+- Bengaluru (2.6)
+- Sheikh Hasina (2.0)
+- Christmas (1.9)
 - Rajasthan (1.9)
 - Roadways (1.9)
-- Christmas (1.6)
-- Karnataka (1.6)
-- Indians (1.3)
-- NEET-PG (1.3)
+- Pakistan (1.6)
+- Akhilesh (1.3)
+- Rahul (1.3)
+- London (1.3)
 - Amazon (1.3)
 - Google (1.3)
-- Infosys (1.3)
 
 ## NewsAPI top headlines (India)
 
 ## GNews top headlines (India)
-- [અમદાવાદની ચોંકાવનારી ઘટના, સ્પામાં મસાજ દરમિયાન 31 વર્ષીય યુવકનું શંકાસ્પદ મોત](https://www.gujaratsamachar.com/news/ahmedabad/shocking-incident-in-ahmedabad-suspicious-of-31-year-old-youth-from-vasna-during-massage-at-spa-50210710367)
-- [Sachin Goswami : ''राज ठाकरेंच्या भाषणानंतर भाषण म्हणजे रफीच्या गाण्यानंतर कच्चा बदामवाल्याला उभं करणं''; गोस्वामींच्या वक्तव्यानंतर हशा](https://marathi.abplive.com/entertainment/sachin-goswami-raj-thackeray-speech-sachin-goswami-kacha-badam-remark-marathi-news-1449058)
-- [Amruta Bane : मराठी अभिनेत्रीनं ‘ईठा’ फेम अभिनेत्यासोबत दिली आनंदाची बातमी; पोस्ट करत म्हणाली, काही स्वप्नं…](https://www.tv9marathi.com/entertainment/amruta-bane-shares-good-news-with-husband-shubhankar-ekbote-actress-bought-new-car-1836423.html)
-- [Employees Warn Centre Of CEO's 'Exit Plan'](https://www.ndtv.com/business-news/spicejet-crisis-rs-210-crore-in-salary-dues-employees-warn-centre-of-ceos-exit-plan-12511648)
-- [टीम इंडिया जीती, लेकिन श्रेयस अय्यर के लिए बढ़ रही हैं मुश्किलें, अगली टी20 सीरीज काफी दूर](https://www.indiatv.in/sports/cricket/team-india-won-but-troubles-for-shreyas-iyer-next-t20-series-is-long-way-2026-12-25-1261520)
-- [Shreyas Iyer Captaincy: इशान किशनची अर्धशतकी खेळी अय्यरची कॅप्टन्सी खाणार? माजी खेळाडूने केली मोठी मागणी, म्हणाले तो बदललाय](https://marathi.abplive.com/sports/cricket/ishan-kishan-82-run-knock-shreyas-iyer-t20-captaincy-former-cricketer-krishnamachari-srikkanth-makes-big-demand-after-ind-vs-sl-2nd-t20i-marathi-news-1449059)
-- [Akhilesh Yadav says Gujarat gained seats while UP betrayed](https://www.deccanherald.com/india/gujarat/gujarat-gained-more-lok-sabha-seats-uttar-pradesh-got-raw-deal-in-delimitation-akhilesh-yadav-4267345)
-- [Sushma Andhare| डॉ. बालाजी फाळके प्रकरणात कंत्राटांच्या अर्थकारणाची चौकशी करा; सुषमा अंधारेंची मागणी](https://pudhari.news/maharashtra/pune/balaji-phalke-case-sushma-andhare-demands-contract-investigation-sb97)
-- [CM Suvendu Adhikari on Atal Krishak Samman Nidhi বড়দিনে অটল কৃষক সম্মান নিধি প্রকল্পের সূচনা, আজই কৃষকদের অ্যাকাউন্টে ঢুকবে ১০,০০০ টাকা](https://bengali.news18.com/news/west-bengal/purba-bardhaman-cm-suvendu-adhikari-on-atal-krishak-samman-nidhi-scheme-launch-purba-bardhaman-rc-3008180.html)
-- [इंतजार करते रहे फडणवीस और केशव मौर्य, BJP की जनआशीर्वाद यात्रा में नहीं पहुंचीं अनुप्रिया पटेल](https://www.aajtak.in/elections/assembly-chunav/story/anupriya-patel-skips-bjp-jan-ashirwad-yatra-event-kashi-bjp-apna-dal-ntc-ksrj-dskc-2730618-2026-12-25)
+- [Woman passenger sexually assaulted in train washroom, co-passengers rescue her](https://m.rediff.com/news/commentary/2026/dec/25/woman-passenger-sexually-assaulted-in-train-washroom-copassengers-rescue-her/8b3c9c4da41308e2ed6c309d126a9a45)
+- [റിഹാന്റെ മരണം വാഹനാപകടത്തിലല്ല, തെരുവുനായ ആക്രമണത്തിൽ; പോസ്റ്റ്മോർട്ടം റിപ്പോർട്ട് പുറത്ത്](https://www.manoramaonline.com/news/latest-news/2026/12/25/autopsy-confirms-8-year-old-rihan-died-from-stray-dog-bites-not-ambulance-crash.html)
+- [Decision on traffic through under-construction Zojila Tunnel rests with NHIDCL: Officials](https://www.greaterkashmir.com/kashmir/decision-on-traffic-through-under-construction-zojila-tunnel-rests-with-nhidcl-officials-12948109)
+- [Christmas travel disrupted as storms, floods hit US: What’s the latest?](https://www.aljazeera.com/news/2026/12/25/christmas-travel-disrupted-as-storms-floods-hit-us-whats-the-latest)
+- [সলমনের ‘মনস্টার’ ছবিতে গাইবেন কাজি তৌকির, সমালোচনারও জবাব দিলেন গায়ক](https://www.aaroananda.com/story/entertainment/in-focus/qazi-touqeer-to-sing-in-salman-khan-upcoming-film-monster/11034311)
+- [బంగ్లాదేశ్‌లో 26, 27న లాక్‌డౌన్.. అవామీ లీగ్ పిలుపు](https://www.andhrajyothy.com/2026/international/awami-league-calls-two-day-lockdown-in-bangladesh-amid-tensions-over-sheikh-hasinas-return-plan-1589186.html)
+- [Ishan Kishan: చరిత్ర సృష్టించిన ఇషాన్ కిషన్.. ఆ అరుదైన ఫీట్‌తో ప్రపంచ రికార్డు!](https://telugu.news18.com/news/sports/ishan-kishan-breaks-world-record-for-most-t20i-runs-in-a-year-at-home-surpasses-brian-bennett-arv-ws-l-3287679.html)
+- [ક્રિસમસના દિવસે જ ટ્રમ્પનો ટેરિફ બોમ્બ, હવે એન્થ્રેસાઇટ કોલસાની આયાત પર લાગશે 100% ટેક્સ](https://www.gujaratsamachar.com/news/international/trumps-tariff-bomb-on-christmas-day-now-100percent-tax-will-be-imposed-on-anthracite-coal-imports-87470697818)
+- [AMCA Bharat Forge: भारत के स्वदेशी स्टेल्थ फाइटर AMCA को मिली नई रफ्तार, भारत फोर्ज की अगुवाई वाला समूह बनाएगा 5 प्रोटोटाइप](https://www.aajtak.in/defence-news/story/bharat-forge-amca-stealth-fighter-prototype-bid-15000-crore-first-flight-2029-dskc-2730877-2026-12-25)
+- [Boxing Day Test: ऑस्ट्रेलिया की प्लेइंग 11 का ऐलान, 4 बड़े बदलाव, कमिंस-हेजलवुड की वापसी](https://www.aajtak.in/sports/cricket/story/aus-vs-nz-boxing-day-test-australia-playing-xi-2026-pat-cummins-hazlewood-return-tspok-dskc-2730886-2026-12-25)
 
 ## X (Twitter) trending topics — India
 _Skipped — set TWITTER_BEARER_TOKEN in .env to enable. Note: GET /1.1/trends/place requires a paid X API tier (Basic or higher)._
